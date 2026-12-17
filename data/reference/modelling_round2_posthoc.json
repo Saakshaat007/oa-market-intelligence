@@ -1,0 +1,31 @@
+{
+ "e3_main": {
+  "chance_hit_rate": 0.4060627322917652,
+  "mean_spearman": {
+   "model": 0.48408867378602155,
+   "segment_reversal": 0.37866065093178086,
+   "specialty_reversal": 0.1221123377083416
+  },
+  "model_versus_flipped": {
+   "segment_reversal": {
+    "estimate": 0.10542802285424069,
+    "lower_at_2_5": 0.06936753131416439,
+    "lower_at_round_percentile": 0.06029881920943043,
+    "share_positive": 1.0
+   },
+   "specialty_reversal": {
+    "estimate": 0.36197633607768,
+    "lower_at_2_5": 0.3126973250421609,
+    "lower_at_round_percentile": 0.2996926165822895,
+    "share_positive": 1.0
+   }
+  },
+  "n_test_months": 44,
+  "top_fifth_hit_rate": {
+   "model": 0.6915778517382796,
+   "segment_reversal": 0.6020888147057933,
+   "specialty_reversal": 0.4492286289913295
+  }
+ },
+ "note": "post hoc, added after the results were seen; outside the plan's rules"
+}

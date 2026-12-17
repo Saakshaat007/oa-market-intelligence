@@ -1,0 +1,120 @@
+{
+ "dim_month": {
+  "rows": 72,
+  "sums": {
+   "month_id": 14567868.0,
+   "year": 145674.0,
+   "quarter": 180.0,
+   "month_number": 468.0
+  },
+  "sha256": "e11ff099e1bf534427dba521f3c461bfd8f895612eb589eff7b5deb73d41691b"
+ },
+ "dim_product": {
+  "rows": 167,
+  "sums": {
+   "product_id": 14028.0
+  },
+  "sha256": "c1dfaf7d27474b665035e45bd04f5c6b4dbe7a73b5cbe427c2406b4219d2ea78"
+ },
+ "dim_specialty": {
+  "rows": 53,
+  "sums": {
+   "specialty_id": 1431.0
+  },
+  "sha256": "c63915341ea96185b58f54eb7f15a5efc0fae16b35a50726d2cd4f5583af2eaa"
+ },
+ "dim_demographics": {
+  "rows": 27,
+  "sums": {
+   "demographic_id": 378.0
+  },
+  "sha256": "fc103a6aa52738fc0051f916bc41a46676daf52397792de9d925bad37cdc93df"
+ },
+ "fact_product_visits": {
+  "rows": 147883,
+  "sums": {
+   "month_id": 29920270727.0,
+   "product_id": 11290462.0,
+   "specialty_id": 1242658.0,
+   "demographic_id": 941060.0,
+   "patient_visits": 5906260.0
+  },
+  "sha256": "455e951d394c1fdfceaad6f695df80581689394d38445e67a6f4b693ccfd5852"
+ },
+ "fact_place_of_service_visits": {
+  "rows": 288,
+  "sums": {
+   "month_id": 58271472.0,
+   "patient_visits": 7658186.0
+  },
+  "sha256": "7814630b408efa04f1ead24a05e2d9218706c554d95e465792910d7b54afb11b"
+ },
+ "gold_visit_share_monthly": {
+  "rows": 72,
+  "sums": {
+   "month_id": 14567868.0,
+   "branded_injectable_visits": 137464.0,
+   "generic_corticosteroid_visits": 5190405.0,
+   "nsaid_otc_visits": 450593.0,
+   "visit_share": 1.706065,
+   "visit_share_lag_1": 1.687205,
+   "visit_share_lag_2": 1.667132,
+   "visit_share_lag_3": 1.649747,
+   "visit_share_roll_3mo": 1.64055,
+   "visit_share_roll_6mo": 1.570754,
+   "months_since_launch": 5148.0,
+   "is_post_launch": 72.0,
+   "competitor_count_on_market": 72.0,
+   "months_since_last_competitor_event": 5148.0,
+   "hospital_visits": 233917.0,
+   "office_visits": 7241217.0,
+   "other_visits": 167493.0,
+   "telehealth_visits": 15559.0
+  },
+  "sha256": "27cff4d88a4fc96f6d76dfb8f5d942de9f54b52c4bdbd62590e507910a3eaeb3"
+ },
+ "gold_segment_adoption": {
+  "rows": 21849,
+  "sums": {
+   "month_id": 4420707175.0,
+   "specialty_id": 296690.0,
+   "demographic_id": 155196.0,
+   "branded_injectable_visits": 137464.0,
+   "total_category_visits": 5778462.0,
+   "segment_visit_share": 441.607987
+  },
+  "sha256": "ff4c1a86c3163bac7d18e6f8cd6200dfb7eedecd10fa9ea35392a6e24d179ddf"
+ },
+ "dim_source_availability": {
+  "rows": 14,
+  "sums": {
+   "lag_months": 0.0,
+   "release_year_lag": 18.0,
+   "release_month": 84.0,
+   "fixed_month": 202609.0
+  },
+  "sha256": "6c6d9b9ef7c3e1232ae09a023d5eb06635e687deb112755f687ebcab9044cf8c"
+ },
+ "mart_signal": {
+  "rows": 596,
+  "sums": {
+   "period_start_month": 120521358.0,
+   "period_end_month": 120523389.0,
+   "value": 779677905.578612,
+   "available_from_month": 120587953.0
+  },
+  "sha256": "7f8c72e84b1d4a34f4b25cb9570ea0e417912a12b8db6b5fbc932282be9038af"
+ },
+ "mart_signal_asof": {
+  "rows": 2112,
+  "sums": {
+   "month_id": 427498887.0,
+   "as_of_month": 427480583.0,
+   "value": 1958238707.246513,
+   "period_end_month": 427008957.0,
+   "available_from_month": 427332169.0,
+   "age_months": 47378.0
+  },
+  "sha256": "0fef119dffd9dbf754cf708c66305e14be2f8e248a7a9f147c12ef25f5496450"
+ }
+}

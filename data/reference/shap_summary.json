@@ -1,0 +1,105 @@
+{
+ "description": "SHAP values of the adopted segment logistic regression (DL-91): how much each kind of information moves the forecasts. A post-hoc explanation of the model, not a cause of share changes; it did not influence which model was chosen.",
+ "method": "Exact SHAP for a linear model: coefficient x (value - average of the fitted rows).",
+ "origin_month_id": 202609,
+ "horizons": {
+  "1": {
+   "C": 1.0,
+   "typical_segment_pct": 1.72,
+   "segments": 122,
+   "matches_stored_forecasts": true,
+   "contributions_add_up": true,
+   "group_share_of_movement_pct": {
+    "The segment's own recent share": 36.8,
+    "The segment's long-run share": 17.8,
+    "Specialty and market context": 16.9,
+    "Age and gender": 11.1,
+    "Which specialty it is": 6.4,
+    "The whole market's share and its recent change": 4.7,
+    "How big the segment is": 3.1,
+    "Time of year": 1.9,
+    "The specialty's long-run share": 1.2
+   },
+   "top_features_pct": {
+    "logit_roll3": 25.3,
+    "logit_seg_history": 12.5,
+    "g4_logit_spec_share_lag1": 11.8,
+    "age_ordinal": 7.8,
+    "specialty_grouped_ORTHOPEDIC SURGERY": 4.2,
+    "specialty_grouped_PHYSICIAN ASSISTANT": 3.9,
+    "logit_market_lag1": 3.6,
+    "seg_log_visits_lag1": 3.3
+   },
+   "example": {
+    "segment": {
+     "specialty_name": "PHYSICIAN ASSISTANT",
+     "age_band": "65 TO 74",
+     "gender": "FEMALE"
+    },
+    "visits_last_month": 7742.0,
+    "forecast_pct": 2.09,
+    "last_month_pct": 2.07,
+    "pushes": {
+     "The segment's own recent share": 0.148,
+     "Which specialty it is": -0.094,
+     "How big the segment is": 0.091,
+     "The whole market's share and its recent change": -0.051,
+     "The segment's long-run share": 0.051,
+     "Age and gender": 0.021,
+     "Time of year": 0.02,
+     "Specialty and market context": 0.019,
+     "The specialty's long-run share": -0.001
+    }
+   }
+  },
+  "3": {
+   "C": 1.0,
+   "typical_segment_pct": 1.74,
+   "segments": 122,
+   "matches_stored_forecasts": true,
+   "contributions_add_up": true,
+   "group_share_of_movement_pct": {
+    "The segment's own recent share": 42.1,
+    "Specialty and market context": 14.5,
+    "The segment's long-run share": 13.8,
+    "Age and gender": 8.2,
+    "Which specialty it is": 7.1,
+    "The specialty's long-run share": 5.2,
+    "The whole market's share and its recent change": 3.5,
+    "Time of year": 3.2,
+    "How big the segment is": 2.5
+   },
+   "top_features_pct": {
+    "logit_roll3": 28.0,
+    "g4_logit_spec_share_lag1": 11.9,
+    "logit_seg_history": 10.6,
+    "age_ordinal": 6.3,
+    "logit_lag1": 5.3,
+    "logit_spec_history": 4.0,
+    "specialty_grouped_ORTHOPEDIC SURGERY": 3.5,
+    "specialty_grouped_PHYSICIAN ASSISTANT": 3.1
+   },
+   "example": {
+    "segment": {
+     "specialty_name": "PHYSICIAN ASSISTANT",
+     "age_band": "65 TO 74",
+     "gender": "FEMALE"
+    },
+    "visits_last_month": 7742.0,
+    "forecast_pct": 2.17,
+    "last_month_pct": 2.07,
+    "pushes": {
+     "The segment's own recent share": 0.152,
+     "How big the segment is": 0.077,
+     "Which specialty it is": -0.074,
+     "The segment's long-run share": 0.042,
+     "The whole market's share and its recent change": -0.04,
+     "Time of year": 0.037,
+     "Specialty and market context": 0.019,
+     "Age and gender": 0.017,
+     "The specialty's long-run share": -0.006
+    }
+   }
+  }
+ }
+}

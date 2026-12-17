@@ -1,0 +1,6100 @@
+{
+ "G5": {
+  "1": {
+   "estimate": -5.830651689520128e-07,
+   "high": 1.583960093236754e-05,
+   "horizon": 1,
+   "log_loss_base": 0.09865728918165212,
+   "log_loss_with_g5": 0.09865787224682107,
+   "low": -1.4721092479969348e-05,
+   "lower_percentile": 2.5,
+   "n_test_months": 46,
+   "n_valid": 2000,
+   "passes": false,
+   "share_positive": 0.447
+  },
+  "3": {
+   "estimate": -1.3260678844079221e-05,
+   "high": 4.315067106388442e-05,
+   "horizon": 3,
+   "log_loss_base": 0.09775223417314531,
+   "log_loss_with_g5": 0.09776549485198939,
+   "low": -8.14643307541843e-05,
+   "lower_percentile": 2.5,
+   "n_test_months": 44,
+   "n_valid": 2000,
+   "passes": false,
+   "share_positive": 0.3405
+  }
+ },
+ "T1": {
+  "1": {
+   "horizon": 1,
+   "scenarios": {
+    "dip_2024_removed": {
+     "best_baseline": "last_month",
+     "fallbacks": {
+      "ets_damped": 0,
+      "ets_seasonal": 0,
+      "last_month": 0,
+      "ridge": 0,
+      "same_month_last_year": 0
+     },
+     "horizon": 1,
+     "lower_percentile": 1.6666666666666667,
+     "models": {
+      "ets_damped": {
+       "estimate": 0.009974987401676225,
+       "high": 0.02893418933334942,
+       "low": -0.013497309695440834,
+       "mae": 0.11130807505218383,
+       "promoted": false,
+       "share_positive": 0.77
+      },
+      "ets_seasonal": {
+       "estimate": -0.002615390318934721,
+       "high": 0.03165706247363822,
+       "low": -0.05282366154184214,
+       "mae": 0.12389845277279478,
+       "promoted": false,
+       "share_positive": 0.33
+      },
+      "ridge": {
+       "estimate": -0.004281578230946853,
+       "high": 0.025195258537971155,
+       "low": -0.04324286846614523,
+       "mae": 0.1255646406848069,
+       "promoted": false,
+       "share_positive": 0.3905
+      }
+     },
+     "n_test_months": 43,
+     "promoted": [],
+     "scenario": "dip_2024_removed",
+     "scores": {
+      "ets_damped": {
+       "cover80": 0.8604651162790697,
+       "cover90": 0.8837209302325582,
+       "gate80": true,
+       "gate90": true,
+       "mae": 0.11130807505218383,
+       "mase": 0.8161593642205498,
+       "rmse": 0.1423038680174011,
+       "score80": 0.5446906972305108,
+       "score90": 0.645713823441709,
+       "width80": 0.42036474663982587,
+       "width90": 0.5395323112568043
+      },
+      "ets_seasonal": {
+       "cover80": 0.627906976744186,
+       "cover90": 0.7209302325581395,
+       "gate80": false,
+       "gate90": false,
+       "mae": 0.12389845277279478,
+       "mase": 0.8961090230181056,
+       "rmse": 0.16135680378908515,
+       "score80": 0.6819702595401999,
+       "score90": 0.9316586005739569,
+       "width80": 0.26532333745950215,
+       "width90": 0.34053881690642224
+      },
+      "last_month": {
+       "cover80": 0.8372093023255814,
+       "cover90": 0.9069767441860465,
+       "gate80": true,
+       "gate90": true,
+       "mae": 0.12128306245386006,
+       "mase": 0.8940615093162423,
+       "rmse": 0.15040272976654015,
+       "score80": 0.5500252663159071,
+       "score90": 0.6962840748028761,
+       "width80": 0.38262052683155423,
+       "width90": 0.5485308582224159
+      },
+      "ridge": {
+       "cover80": 0.8604651162790697,
+       "cover90": 0.9069767441860465,
+       "gate80": true,
+       "gate90": true,
+       "mae": 0.1255646406848069,
+       "mase": 0.9100000197687551,
+       "rmse": 0.15922073299287093,
+       "score80": 0.6275384112410932,
+       "score90": 0.7581057586862202,
+       "width80": 0.48036768424534537,
+       "width90": 0.5847820295542862
+      },
+      "same_month_last_year": {
+       "cover80": 0.7906976744186046,
+       "cover90": 0.8604651162790697,
+       "gate80": true,
+       "gate90": true,
+       "mae": 0.27450710755836005,
+       "mase": 2.0100033778279194,
+       "rmse": 0.3181415178322282,
+       "score80": 1.0391429929891336,
+       "score90": 1.285093298362298,
+       "width80": 0.811593212550057,
+       "width90": 1.0107878366072494
+      }
+     },
+     "serving": "last_month",
+     "serving_is_baseline": true,
+     "serving_reason": "no promoted model"
+    },
+    "main": {
+     "best_baseline": "last_month",
+     "fallbacks": {
+      "ets_damped": 0,
+      "ets_seasonal": 0,
+      "last_month": 0,
+      "ridge": 0,
+      "same_month_last_year": 0
+     },
+     "horizon": 1,
+     "lower_percentile": 1.6666666666666667,
+     "models": {
+      "ets_damped": {
+       "estimate": 0.007817905796874774,
+       "high": 0.0258229597544876,
+       "low": -0.013385507959487853,
+       "mae": 0.11579930380412361,
+       "promoted": false,
+       "share_positive": 0.7
+      },
+      "ets_seasonal": {
+       "estimate": 0.00014872276208646729,
+       "high": 0.028196054987642223,
+       "low": -0.038523572890895016,
+       "mae": 0.12346848683891191,
+       "promoted": false,
+       "share_positive": 0.378
+      },
+      "ridge": {
+       "estimate": -0.006053007823850945,
+       "high": 0.021943125097962795,
+       "low": -0.04164208694068795,
+       "mae": 0.12967021742484933,
+       "promoted": false,
+       "share_positive": 0.3305
+      }
+     },
+     "n_test_months": 48,
+     "promoted": [],
+     "scenario": "main",
+     "scores": {
+      "ets_damped": {
+       "cover80": 0.8333333333333334,
+       "cover90": 0.8541666666666666,
+       "gate80": true,
+       "gate90": true,
+       "mae": 0.11579930380412361,
+       "mase": 0.8462280482928523,
+       "rmse": 0.14776239741019698,
+       "score80": 0.5608939059073891,
+       "score90": 0.6402294252348767,
+       "width80": 0.42228502982247057,
+       "width90": 0.5419969680389952
+      },
+      "ets_seasonal": {
+       "cover80": 0.6041666666666666,
+       "cover90": 0.7291666666666666,
+       "gate80": false,
+       "gate90": false,
+       "mae": 0.12346848683891191,
+       "mase": 0.892025500501258,
+       "rmse": 0.1599093575849496,
+       "score80": 0.666104682274557,
+       "score90": 0.8912901557568628,
+       "width80": 0.2683187369790406,
+       "width90": 0.34438337056805185
+      },
+      "last_month": {
+       "cover80": 0.8333333333333334,
+       "cover90": 0.8958333333333334,
+       "gate80": true,
+       "gate90": true,
+       "mae": 0.12361720960099838,
+       "mase": 0.9082635176076987,
+       "rmse": 0.15256318416548942,
+       "score80": 0.5574614855787184,
+       "score90": 0.6823612819819916,
+       "width80": 0.38789510540561656,
+       "width90": 0.5477430242526077
+      },
+      "ridge": {
+       "cover80": 0.8333333333333334,
+       "cover90": 0.9166666666666666,
+       "gate80": true,
+       "gate90": true,
+       "mae": 0.12967021742484933,
+       "mase": 0.9379486871690018,
+       "rmse": 0.16361015083709596,
+       "score80": 0.6240341459927443,
+       "score90": 0.747113368589115,
+       "width80": 0.4837434780003904,
+       "width90": 0.5918441945750909
+      },
+      "same_month_last_year": {
+       "cover80": 0.7291666666666666,
+       "cover90": 0.7916666666666666,
+       "gate80": true,
+       "gate90": false,
+       "mae": 0.3295576270277929,
+       "mase": 2.3964320489534154,
+       "rmse": 0.4015831721628703,
+       "score80": 1.3017477203032817,
+       "score90": 1.6603184031369533,
+       "width80": 0.8183179518574392,
+       "width90": 1.0150087128071283
+      }
+     },
+     "serving": "last_month",
+     "serving_is_baseline": true,
+     "serving_reason": "no promoted model"
+    }
+   }
+  },
+  "3": {
+   "horizon": 3,
+   "scenarios": {
+    "dip_2024_removed": {
+     "best_baseline": "last_month",
+     "fallbacks": {
+      "ets_damped": 0,
+      "ets_seasonal": 0,
+      "last_month": 0,
+      "ridge": 0,
+      "same_month_last_year": 0
+     },
+     "horizon": 3,
+     "lower_percentile": 0.8333333333333334,
+     "models": {
+      "ets_damped": {
+       "estimate": 0.002587139439095415,
+       "high": 0.01998582084319422,
+       "low": -0.013950621972762863,
+       "mae": 0.13142931255803628,
+       "promoted": false,
+       "share_positive": 0.6855
+      },
+      "ets_seasonal": {
+       "estimate": -0.044307421110006046,
+       "high": 0.01522623286298663,
+       "low": -0.10924927953567709,
+       "mae": 0.17832387310713774,
+       "promoted": false,
+       "share_positive": 0.0365
+      },
+      "ridge": {
+       "estimate": -0.051359322724929074,
+       "high": 0.023774270751118664,
+       "low": -0.14214311387860212,
+       "mae": 0.18537577472206077,
+       "promoted": false,
+       "share_positive": 0.0955
+      }
+     },
+     "n_test_months": 41,
+     "promoted": [],
+     "scenario": "dip_2024_removed",
+     "scores": {
+      "ets_damped": {
+       "cover80": 0.9024390243902439,
+       "cover90": 0.926829268292683,
+       "gate80": true,
+       "gate90": true,
+       "mae": 0.13142931255803628,
+       "mase": 0.9408084489946755,
+       "rmse": 0.17955966804309362,
+       "score80": 0.7172504002247467,
+       "score90": 0.8927140205975158,
+       "width80": 0.5672823112697641,
+       "width90": 0.7280989640092732
+      },
+      "ets_seasonal": {
+       "cover80": 0.7560975609756098,
+       "cover90": 0.8292682926829268,
+       "gate80": true,
+       "gate90": true,
+       "mae": 0.17832387310713774,
+       "mase": 1.275795620097482,
+       "rmse": 0.24828715861693534,
+       "score80": 1.0403556427219416,
+       "score90": 1.591784315055154,
+       "width80": 0.43329108858400167,
+       "width90": 0.5561230915279496
+      },
+      "last_month": {
+       "cover80": 0.8536585365853658,
+       "cover90": 0.926829268292683,
+       "gate80": true,
+       "gate90": true,
+       "mae": 0.1340164519971317,
+       "mase": 0.959301769863095,
+       "rmse": 0.18114336866060152,
+       "score80": 0.7123468899294416,
+       "score90": 0.9053232129116052,
+       "width80": 0.5454241796032928,
+       "width90": 0.6905019640387543
+      },
+      "ridge": {
+       "cover80": 0.7804878048780488,
+       "cover90": 0.8292682926829268,
+       "gate80": true,
+       "gate90": true,
+       "mae": 0.18537577472206077,
+       "mase": 1.3198268442565675,
+       "rmse": 0.24829808984016508,
+       "score80": 0.9169446138003499,
+       "score90": 1.0966361780584444,
+       "width80": 0.6691254443148815,
+       "width90": 0.7475684883912753
+      },
+      "same_month_last_year": {
+       "cover80": 0.8292682926829268,
+       "cover90": 0.8536585365853658,
+       "gate80": true,
+       "gate90": true,
+       "mae": 0.26796494690173145,
+       "mase": 1.9479927247806412,
+       "rmse": 0.31304467863274404,
+       "score80": 1.0693584251916919,
+       "score90": 1.3412230775611824,
+       "width80": 0.822552244657706,
+       "width90": 1.0231334444723723
+      }
+     },
+     "serving": "last_month",
+     "serving_is_baseline": true,
+     "serving_reason": "no promoted model"
+    },
+    "main": {
+     "best_baseline": "last_month",
+     "fallbacks": {
+      "ets_damped": 0,
+      "ets_seasonal": 0,
+      "last_month": 0,
+      "ridge": 0,
+      "same_month_last_year": 0
+     },
+     "horizon": 3,
+     "lower_percentile": 0.8333333333333334,
+     "models": {
+      "ets_damped": {
+       "estimate": -0.000921787496488885,
+       "high": 0.01498524050775034,
+       "low": -0.017259037254505498,
+       "mae": 0.14589945369354496,
+       "promoted": false,
+       "share_positive": 0.4725
+      },
+      "ets_seasonal": {
+       "estimate": -0.042404273628205646,
+       "high": 0.007480665066519772,
+       "low": -0.10345118376123087,
+       "mae": 0.18738193982526172,
+       "promoted": false,
+       "share_positive": 0.0265
+      },
+      "ridge": {
+       "estimate": -0.06435961374891638,
+       "high": 0.017298459339446168,
+       "low": -0.16220450345589352,
+       "mae": 0.20933727994597245,
+       "promoted": false,
+       "share_positive": 0.0495
+      }
+     },
+     "n_test_months": 46,
+     "promoted": [],
+     "scenario": "main",
+     "scores": {
+      "ets_damped": {
+       "cover80": 0.8695652173913043,
+       "cover90": 0.8913043478260869,
+       "gate80": true,
+       "gate90": true,
+       "mae": 0.14589945369354496,
+       "mase": 1.0447452598702451,
+       "rmse": 0.19694776014559495,
+       "score80": 0.7602498052104858,
+       "score90": 0.9199871162816744,
+       "width80": 0.5695333779349682,
+       "width90": 0.7309881767950238
+      },
+      "ets_seasonal": {
+       "cover80": 0.717391304347826,
+       "cover90": 0.782608695652174,
+       "gate80": true,
+       "gate90": false,
+       "mae": 0.18738193982526172,
+       "mase": 1.3402925387343247,
+       "rmse": 0.25282525495220537,
+       "score80": 1.0513095501174572,
+       "score90": 1.538611984664854,
+       "width80": 0.44001115085042963,
+       "width90": 0.5647481980702498
+      },
+      "last_month": {
+       "cover80": 0.8260869565217391,
+       "cover90": 0.9130434782608695,
+       "gate80": true,
+       "gate90": true,
+       "mae": 0.14497766619705607,
+       "mase": 1.0384450448465856,
+       "rmse": 0.19597097936962565,
+       "score80": 0.7466169729622899,
+       "score90": 0.888632711512374,
+       "width80": 0.5450526937359227,
+       "width90": 0.6959240018029745
+      },
+      "ridge": {
+       "cover80": 0.782608695652174,
+       "cover90": 0.8260869565217391,
+       "gate80": true,
+       "gate90": true,
+       "mae": 0.20933727994597245,
+       "mase": 1.4913322431755995,
+       "rmse": 0.2732203233065449,
+       "score80": 0.9046708036633859,
+       "score90": 1.070553917252748,
+       "width80": 0.6784689466519572,
+       "width90": 0.7535781801115355
+      },
+      "same_month_last_year": {
+       "cover80": 0.7391304347826086,
+       "cover90": 0.782608695652174,
+       "gate80": true,
+       "gate90": false,
+       "mae": 0.32612007163686024,
+       "mase": 2.359341534472249,
+       "rmse": 0.40126394957934636,
+       "score80": 1.3997744581903675,
+       "score90": 1.8659115409367155,
+       "width80": 0.8204490979596385,
+       "width90": 1.015070682313698
+      }
+     },
+     "serving": "last_month",
+     "serving_is_baseline": true,
+     "serving_reason": "no promoted model"
+    }
+   }
+  },
+  "6": {
+   "horizon": 6,
+   "scenarios": {
+    "dip_2024_removed": {
+     "best_baseline": "last_month",
+     "fallbacks": {
+      "ets_damped": 0,
+      "ets_seasonal": 0,
+      "last_month": 0,
+      "ridge": 0,
+      "same_month_last_year": 0
+     },
+     "horizon": 6,
+     "lower_percentile": 0.8333333333333334,
+     "models": {
+      "ets_damped": {
+       "estimate": 0.000771081837694032,
+       "high": 0.02384948775299581,
+       "low": -0.02653599968823503,
+       "mae": 0.18776958393406318,
+       "promoted": false,
+       "share_positive": 0.5
+      },
+      "ets_seasonal": {
+       "estimate": -0.0649886674570267,
+       "high": 0.06163432609169998,
+       "low": -0.16334685865082427,
+       "mae": 0.2535293332287839,
+       "promoted": false,
+       "share_positive": 0.315
+      },
+      "ridge": {
+       "estimate": -0.08278457655768146,
+       "high": 0.028631482278305857,
+       "low": -0.20443022807064845,
+       "mae": 0.27132524232943867,
+       "promoted": false,
+       "share_positive": 0.042
+      }
+     },
+     "n_test_months": 38,
+     "promoted": [],
+     "scenario": "dip_2024_removed",
+     "scores": {
+      "ets_damped": {
+       "cover80": 0.8421052631578947,
+       "cover90": 0.8947368421052632,
+       "gate80": true,
+       "gate90": true,
+       "mae": 0.18776958393406318,
+       "mase": 1.3365183988962506,
+       "rmse": 0.23915282131295768,
+       "score80": 0.9168124390420597,
+       "score90": 1.0487086334970677,
+       "width80": 0.7384949535331946,
+       "width90": 0.9478480113191821
+      },
+      "ets_seasonal": {
+       "cover80": 0.7368421052631579,
+       "cover90": 0.7631578947368421,
+       "gate80": true,
+       "gate90": false,
+       "mae": 0.2535293332287839,
+       "mase": 1.833421999421237,
+       "rmse": 0.357679238379413,
+       "score80": 1.6147669351903005,
+       "score90": 2.4362184161241345,
+       "width80": 0.6311734470961173,
+       "width90": 0.810102349061803
+      },
+      "last_month": {
+       "cover80": 0.8947368421052632,
+       "cover90": 0.8947368421052632,
+       "gate80": true,
+       "gate90": true,
+       "mae": 0.1885406657717572,
+       "mase": 1.3453374980827473,
+       "rmse": 0.2412704447037546,
+       "score80": 0.8707027138633051,
+       "score90": 1.086507662386114,
+       "width80": 0.7336416390372095,
+       "width90": 0.8589474571320096
+      },
+      "ridge": {
+       "cover80": 0.5526315789473685,
+       "cover90": 0.7894736842105263,
+       "gate80": false,
+       "gate90": false,
+       "mae": 0.27132524232943867,
+       "mase": 1.9298032570393628,
+       "rmse": 0.3499699448725524,
+       "score80": 1.4215411344681463,
+       "score90": 1.4434191136474366,
+       "width80": 0.8341592503424936,
+       "width90": 1.116289729778904
+      },
+      "same_month_last_year": {
+       "cover80": 0.8947368421052632,
+       "cover90": 0.9210526315789473,
+       "gate80": true,
+       "gate90": true,
+       "mae": 0.24802872732348077,
+       "mase": 1.7808212605370468,
+       "rmse": 0.2890633173110019,
+       "score80": 0.9082534051744278,
+       "score90": 1.0865537712574949,
+       "width80": 0.8305529595128616,
+       "width90": 1.0328571773308108
+      }
+     },
+     "serving": "last_month",
+     "serving_is_baseline": true,
+     "serving_reason": "no promoted model"
+    },
+    "main": {
+     "best_baseline": "last_month",
+     "fallbacks": {
+      "ets_damped": 0,
+      "ets_seasonal": 0,
+      "last_month": 0,
+      "ridge": 0,
+      "same_month_last_year": 0
+     },
+     "horizon": 6,
+     "lower_percentile": 0.8333333333333334,
+     "models": {
+      "ets_damped": {
+       "estimate": -0.0015205048344092698,
+       "high": 0.01980503591722905,
+       "low": -0.02536917176595622,
+       "mae": 0.20658450999660058,
+       "promoted": false,
+       "share_positive": 0.4075
+      },
+      "ets_seasonal": {
+       "estimate": -0.0466389752357636,
+       "high": 0.06969174863012383,
+       "low": -0.13528840305801587,
+       "mae": 0.2517029803979549,
+       "promoted": false,
+       "share_positive": 0.4265
+      },
+      "ridge": {
+       "estimate": -0.13072179622145846,
+       "high": 0.0036162759747131587,
+       "low": -0.29630055865900434,
+       "mae": 0.3357858013836498,
+       "promoted": false,
+       "share_positive": 0.01
+      }
+     },
+     "n_test_months": 43,
+     "promoted": [],
+     "scenario": "main",
+     "scores": {
+      "ets_damped": {
+       "cover80": 0.813953488372093,
+       "cover90": 0.8837209302325582,
+       "gate80": true,
+       "gate90": true,
+       "mae": 0.20658450999660058,
+       "mase": 1.463359837767643,
+       "rmse": 0.2603934171426028,
+       "score80": 0.9614827506663136,
+       "score90": 1.0636444187474259,
+       "width80": 0.7431468576245708,
+       "width90": 0.9538186655812906
+      },
+      "ets_seasonal": {
+       "cover80": 0.7441860465116279,
+       "cover90": 0.7674418604651163,
+       "gate80": true,
+       "gate90": false,
+       "mae": 0.2517029803979549,
+       "mase": 1.8119756999050183,
+       "rmse": 0.34982371866238954,
+       "score80": 1.549379044355157,
+       "score90": 2.29007084686982,
+       "width80": 0.6447899269528921,
+       "width90": 0.8275789117541592
+      },
+      "last_month": {
+       "cover80": 0.8604651162790697,
+       "cover90": 0.8837209302325582,
+       "gate80": true,
+       "gate90": true,
+       "mae": 0.2050640051621913,
+       "mase": 1.4559438089022372,
+       "rmse": 0.2611702157297203,
+       "score80": 0.883720780274324,
+       "score90": 1.0902015303575432,
+       "width80": 0.7353575612466278,
+       "width90": 0.8641444278713637
+      },
+      "ridge": {
+       "cover80": 0.5116279069767442,
+       "cover90": 0.7209302325581395,
+       "gate80": false,
+       "gate90": false,
+       "mae": 0.3357858013836498,
+       "mase": 2.3704608147366915,
+       "rmse": 0.4360415060412487,
+       "score80": 1.578472648992175,
+       "score90": 1.7783471834438254,
+       "width80": 0.8436809546243342,
+       "width90": 1.0993691984313403
+      },
+      "same_month_last_year": {
+       "cover80": 0.7906976744186046,
+       "cover90": 0.813953488372093,
+       "gate80": true,
+       "gate90": true,
+       "mae": 0.3125593514096941,
+       "mase": 2.2196720440680737,
+       "rmse": 0.3907030003517305,
+       "score80": 1.3135266477908,
+       "score90": 1.8192650240019008,
+       "width80": 0.8246946189249406,
+       "width90": 1.0143944993228122
+      }
+     },
+     "serving": "last_month",
+     "serving_is_baseline": true,
+     "serving_reason": "no promoted model"
+    }
+   }
+  }
+ },
+ "T2": {
+  "1": {
+   "calibration": {
+    "gbm": {
+     "by_size": {
+      "1000 and over": {
+       "n_rows": 1003,
+       "ratio_minus_one": 0.009545048133725809
+      },
+      "200 to 999": {
+       "n_rows": 1385,
+       "ratio_minus_one": 0.036989623458597354
+      },
+      "50 to 199": {
+       "n_rows": 2049,
+       "ratio_minus_one": 0.011989677369241614
+      },
+      "under 50": {
+       "n_rows": 1079,
+       "ratio_minus_one": -0.08762919208710374
+      }
+     },
+     "by_specialty": {
+      "ALLERGY": {
+       "n_rows": 1,
+       "ratio_minus_one": null
+      },
+      "ANESTHESIOLOGY": {
+       "n_rows": 402,
+       "ratio_minus_one": 0.17719312237896645
+      },
+      "EMERGENCY MEDICINE": {
+       "n_rows": 27,
+       "ratio_minus_one": -0.0556114614361336
+      },
+      "FAMILY PRACTICE": {
+       "n_rows": 464,
+       "ratio_minus_one": -0.12995565429735967
+      },
+      "GENERAL SURGERY": {
+       "n_rows": 33,
+       "ratio_minus_one": -0.06454309659572499
+      },
+      "INTERNAL MEDICINE": {
+       "n_rows": 458,
+       "ratio_minus_one": 0.4894303322911282
+      },
+      "NURSE PRACTITIONER": {
+       "n_rows": 550,
+       "ratio_minus_one": 0.055281002523297484
+      },
+      "ORTHO SURG OF SPINE": {
+       "n_rows": 8,
+       "ratio_minus_one": null
+      },
+      "ORTHOPEDIC SURGERY": {
+       "n_rows": 555,
+       "ratio_minus_one": 0.01828209796771496
+      },
+      "OSTEOPATHIC MEDICINE": {
+       "n_rows": 543,
+       "ratio_minus_one": 0.07427983238722824
+      },
+      "OTHER": {
+       "n_rows": 93,
+       "ratio_minus_one": 0.07738339138264982
+      },
+      "OTHER SURGERY": {
+       "n_rows": 4,
+       "ratio_minus_one": -0.70169925531483
+      },
+      "PAIN MEDICINE": {
+       "n_rows": 431,
+       "ratio_minus_one": -0.14308282919008541
+      },
+      "PEDIATRICS": {
+       "n_rows": 23,
+       "ratio_minus_one": -0.38357843398302993
+      },
+      "PHYSICAL MEDICINE & REHAB": {
+       "n_rows": 462,
+       "ratio_minus_one": -0.014915564229011857
+      },
+      "PHYSICIAN ASSISTANT": {
+       "n_rows": 555,
+       "ratio_minus_one": -0.0030437097971889315
+      },
+      "RHEUMATOLOGY": {
+       "n_rows": 421,
+       "ratio_minus_one": -0.018503550178046724
+      },
+      "SPORTS MEDICINE": {
+       "n_rows": 486,
+       "ratio_minus_one": 0.03281108571715441
+      }
+     },
+     "ratio_minus_one": 0.014225617532967583,
+     "slope": 0.9416570981096067
+    },
+    "logistic": {
+     "by_size": {
+      "1000 and over": {
+       "n_rows": 1003,
+       "ratio_minus_one": 0.01108363517041977
+      },
+      "200 to 999": {
+       "n_rows": 1385,
+       "ratio_minus_one": 0.0455535564179399
+      },
+      "50 to 199": {
+       "n_rows": 2049,
+       "ratio_minus_one": -0.006458639978822123
+      },
+      "under 50": {
+       "n_rows": 1079,
+       "ratio_minus_one": -0.07818597211060907
+      }
+     },
+     "by_specialty": {
+      "ALLERGY": {
+       "n_rows": 1,
+       "ratio_minus_one": null
+      },
+      "ANESTHESIOLOGY": {
+       "n_rows": 402,
+       "ratio_minus_one": 0.10379106287959172
+      },
+      "EMERGENCY MEDICINE": {
+       "n_rows": 27,
+       "ratio_minus_one": -0.0944597117060465
+      },
+      "FAMILY PRACTICE": {
+       "n_rows": 464,
+       "ratio_minus_one": -0.11636153923547266
+      },
+      "GENERAL SURGERY": {
+       "n_rows": 33,
+       "ratio_minus_one": 0.08055514691502674
+      },
+      "INTERNAL MEDICINE": {
+       "n_rows": 458,
+       "ratio_minus_one": 0.5618025239877258
+      },
+      "NURSE PRACTITIONER": {
+       "n_rows": 550,
+       "ratio_minus_one": 0.07812294080253701
+      },
+      "ORTHO SURG OF SPINE": {
+       "n_rows": 8,
+       "ratio_minus_one": null
+      },
+      "ORTHOPEDIC SURGERY": {
+       "n_rows": 555,
+       "ratio_minus_one": 0.009718377848382698
+      },
+      "OSTEOPATHIC MEDICINE": {
+       "n_rows": 543,
+       "ratio_minus_one": 0.08291261188893251
+      },
+      "OTHER": {
+       "n_rows": 93,
+       "ratio_minus_one": -0.05924901343602518
+      },
+      "OTHER SURGERY": {
+       "n_rows": 4,
+       "ratio_minus_one": -0.7070718684401074
+      },
+      "PAIN MEDICINE": {
+       "n_rows": 431,
+       "ratio_minus_one": -0.1864100065787595
+      },
+      "PEDIATRICS": {
+       "n_rows": 23,
+       "ratio_minus_one": -0.09160224246878057
+      },
+      "PHYSICAL MEDICINE & REHAB": {
+       "n_rows": 462,
+       "ratio_minus_one": -0.029506512750940628
+      },
+      "PHYSICIAN ASSISTANT": {
+       "n_rows": 555,
+       "ratio_minus_one": 0.0004962111177002626
+      },
+      "RHEUMATOLOGY": {
+       "n_rows": 421,
+       "ratio_minus_one": 0.033664455773656066
+      },
+      "SPORTS MEDICINE": {
+       "n_rows": 486,
+       "ratio_minus_one": 0.02705028206575366
+      }
+     },
+     "ratio_minus_one": 0.01579628605385186,
+     "slope": 1.0339674966299657
+    },
+    "rf": {
+     "by_size": {
+      "1000 and over": {
+       "n_rows": 1003,
+       "ratio_minus_one": 0.028168465037257784
+      },
+      "200 to 999": {
+       "n_rows": 1385,
+       "ratio_minus_one": 0.0433514800652246
+      },
+      "50 to 199": {
+       "n_rows": 2049,
+       "ratio_minus_one": 0.025946454888594372
+      },
+      "under 50": {
+       "n_rows": 1079,
+       "ratio_minus_one": -0.09691361407482035
+      }
+     },
+     "by_specialty": {
+      "ALLERGY": {
+       "n_rows": 1,
+       "ratio_minus_one": null
+      },
+      "ANESTHESIOLOGY": {
+       "n_rows": 402,
+       "ratio_minus_one": 0.2770828614354912
+      },
+      "EMERGENCY MEDICINE": {
+       "n_rows": 27,
+       "ratio_minus_one": -0.06822641539460039
+      },
+      "FAMILY PRACTICE": {
+       "n_rows": 464,
+       "ratio_minus_one": -0.10864203355072122
+      },
+      "GENERAL SURGERY": {
+       "n_rows": 33,
+       "ratio_minus_one": 0.3448422485108009
+      },
+      "INTERNAL MEDICINE": {
+       "n_rows": 458,
+       "ratio_minus_one": 0.5489785768329436
+      },
+      "NURSE PRACTITIONER": {
+       "n_rows": 550,
+       "ratio_minus_one": 0.0576353065001427
+      },
+      "ORTHO SURG OF SPINE": {
+       "n_rows": 8,
+       "ratio_minus_one": null
+      },
+      "ORTHOPEDIC SURGERY": {
+       "n_rows": 555,
+       "ratio_minus_one": 0.039417014385083604
+      },
+      "OSTEOPATHIC MEDICINE": {
+       "n_rows": 543,
+       "ratio_minus_one": 0.08815913372696849
+      },
+      "OTHER": {
+       "n_rows": 93,
+       "ratio_minus_one": 0.29992931486198615
+      },
+      "OTHER SURGERY": {
+       "n_rows": 4,
+       "ratio_minus_one": -0.44060082604658124
+      },
+      "PAIN MEDICINE": {
+       "n_rows": 431,
+       "ratio_minus_one": -0.12200100867065611
+      },
+      "PEDIATRICS": {
+       "n_rows": 23,
+       "ratio_minus_one": -0.6687435981746555
+      },
+      "PHYSICAL MEDICINE & REHAB": {
+       "n_rows": 462,
+       "ratio_minus_one": -0.032310594668135795
+      },
+      "PHYSICIAN ASSISTANT": {
+       "n_rows": 555,
+       "ratio_minus_one": 0.015328102277066602
+      },
+      "RHEUMATOLOGY": {
+       "n_rows": 421,
+       "ratio_minus_one": 0.07489794873178646
+      },
+      "SPORTS MEDICINE": {
+       "n_rows": 486,
+       "ratio_minus_one": 0.04028541483839998
+      }
+     },
+     "ratio_minus_one": 0.029761323764363468,
+     "slope": 0.9452176973435608
+    }
+   },
+   "horizon": 1,
+   "n_paired_rows": 8477,
+   "scenarios": {
+    "covid_removed": {
+     "baseline_log_loss": {
+      "last_month": 0.09918036053563181,
+      "market": 0.10122670135635733,
+      "segment_history": 0.1000336549122186,
+      "specialty_history": 0.10149984609303907
+     },
+     "best_baseline": "last_month",
+     "horizon": 1,
+     "lower_percentile": 1.6666666666666667,
+     "models": {
+      "gbm": {
+       "estimate": 0.0005486756282221117,
+       "high": 0.0006183415363849101,
+       "log_loss": 0.0986316849074097,
+       "low": 0.00048066657221553996,
+       "months_better": 46,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.005532099553368663,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.0005230713539796927,
+       "high": 0.0005820453265377806,
+       "log_loss": 0.09865728918165212,
+       "low": 0.00046297529587590035,
+       "months_better": 46,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.005273940840251057,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.0004783179882656696,
+       "high": 0.0005432778786611673,
+       "log_loss": 0.09870204254736614,
+       "low": 0.0004156087823428728,
+       "months_better": 46,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.004822708706466416,
+       "share_positive": 1.0
+      }
+     },
+     "n_test_months": 46,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "gbm is not clearly better than logistic"
+    },
+    "dip_2024_removed": {
+     "baseline_log_loss": {
+      "last_month": 0.09944876560268039,
+      "market": 0.10147735609867756,
+      "segment_history": 0.10028332239456607,
+      "specialty_history": 0.10174027259100721
+     },
+     "best_baseline": "last_month",
+     "horizon": 1,
+     "lower_percentile": 1.6666666666666667,
+     "models": {
+      "gbm": {
+       "estimate": 0.0005243749463932357,
+       "high": 0.0005957850360867184,
+       "log_loss": 0.09892439065628715,
+       "low": 0.0004620198360035258,
+       "months_better": 41,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.005272815034107397,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.0005039174482624753,
+       "high": 0.0005649492990560033,
+       "log_loss": 0.09894484815441791,
+       "low": 0.0004465476137716711,
+       "months_better": 41,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.005067106114476433,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.0004586122830970152,
+       "high": 0.0005246057211403008,
+       "log_loss": 0.09899015331958337,
+       "low": 0.00039840604523085126,
+       "months_better": 41,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.004611543243576012,
+       "share_positive": 1.0
+      }
+     },
+     "n_test_months": 41,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "gbm is not clearly better than logistic"
+    },
+    "main": {
+     "baseline_log_loss": {
+      "last_month": 0.09918036053563181,
+      "market": 0.10122670135635733,
+      "segment_history": 0.1000336549122186,
+      "specialty_history": 0.10149984609303907
+     },
+     "best_baseline": "last_month",
+     "horizon": 1,
+     "lower_percentile": 1.6666666666666667,
+     "models": {
+      "gbm": {
+       "estimate": 0.0005486756282221117,
+       "high": 0.0006183415363849101,
+       "log_loss": 0.0986316849074097,
+       "low": 0.00048066657221553996,
+       "months_better": 46,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.005532099553368663,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.0005230713539796927,
+       "high": 0.0005820453265377806,
+       "log_loss": 0.09865728918165212,
+       "low": 0.00046297529587590035,
+       "months_better": 46,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.005273940840251057,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.0004783179882656696,
+       "high": 0.0005432778786611673,
+       "log_loss": 0.09870204254736614,
+       "low": 0.0004156087823428728,
+       "months_better": 46,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.004822708706466416,
+       "share_positive": 1.0
+      }
+     },
+     "n_test_months": 46,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "gbm is not clearly better than logistic"
+    },
+    "pediatrics_removed": {
+     "baseline_log_loss": {
+      "last_month": 0.09910483767596731,
+      "market": 0.10103885121823777,
+      "segment_history": 0.09995720989291125,
+      "specialty_history": 0.10141575012664175
+     },
+     "best_baseline": "last_month",
+     "horizon": 1,
+     "lower_percentile": 1.6666666666666667,
+     "models": {
+      "gbm": {
+       "estimate": 0.0005618985744941241,
+       "high": 0.0006308356072175213,
+       "log_loss": 0.09854293910147319,
+       "low": 0.0004925449765845751,
+       "months_better": 46,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.005669739113354939,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.0005224923206963161,
+       "high": 0.0005823893815799907,
+       "log_loss": 0.098582345355271,
+       "low": 0.00046112697339915725,
+       "months_better": 46,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.005272117213941205,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.0005060313085328144,
+       "high": 0.0005673933756320007,
+       "log_loss": 0.0985988063674345,
+       "low": 0.00044592766736827885,
+       "months_better": 46,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.0051060202549075544,
+       "share_positive": 1.0
+      }
+     },
+     "n_test_months": 46,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "gbm",
+     "serving_is_baseline": false,
+     "serving_reason": "best score"
+    }
+   }
+  },
+  "3": {
+   "calibration": {
+    "gbm": {
+     "by_size": {
+      "1000 and over": {
+       "n_rows": 957,
+       "ratio_minus_one": 0.02733999525936115
+      },
+      "200 to 999": {
+       "n_rows": 1324,
+       "ratio_minus_one": 0.06454010961063861
+      },
+      "50 to 199": {
+       "n_rows": 1966,
+       "ratio_minus_one": 0.016246350395256348
+      },
+      "under 50": {
+       "n_rows": 1027,
+       "ratio_minus_one": -0.06580224206480578
+      }
+     },
+     "by_specialty": {
+      "ALLERGY": {
+       "n_rows": 1,
+       "ratio_minus_one": null
+      },
+      "ANESTHESIOLOGY": {
+       "n_rows": 386,
+       "ratio_minus_one": 0.21868547309961417
+      },
+      "EMERGENCY MEDICINE": {
+       "n_rows": 24,
+       "ratio_minus_one": 0.35871353372669934
+      },
+      "FAMILY PRACTICE": {
+       "n_rows": 444,
+       "ratio_minus_one": -0.1844145644201548
+      },
+      "GENERAL SURGERY": {
+       "n_rows": 33,
+       "ratio_minus_one": 0.012389931421197042
+      },
+      "INTERNAL MEDICINE": {
+       "n_rows": 438,
+       "ratio_minus_one": 0.45797302562983844
+      },
+      "NURSE PRACTITIONER": {
+       "n_rows": 526,
+       "ratio_minus_one": 0.10886969536387192
+      },
+      "ORTHO SURG OF SPINE": {
+       "n_rows": 8,
+       "ratio_minus_one": -0.46539240324016096
+      },
+      "ORTHOPEDIC SURGERY": {
+       "n_rows": 531,
+       "ratio_minus_one": 0.03654592875649176
+      },
+      "OSTEOPATHIC MEDICINE": {
+       "n_rows": 520,
+       "ratio_minus_one": 0.13609056772261718
+      },
+      "OTHER": {
+       "n_rows": 89,
+       "ratio_minus_one": -0.07564915773936653
+      },
+      "OTHER SURGERY": {
+       "n_rows": 4,
+       "ratio_minus_one": null
+      },
+      "PAIN MEDICINE": {
+       "n_rows": 412,
+       "ratio_minus_one": -0.21731790808294082
+      },
+      "PEDIATRICS": {
+       "n_rows": 19,
+       "ratio_minus_one": -0.40108957878780016
+      },
+      "PHYSICAL MEDICINE & REHAB": {
+       "n_rows": 442,
+       "ratio_minus_one": 0.021675211192518473
+      },
+      "PHYSICIAN ASSISTANT": {
+       "n_rows": 531,
+       "ratio_minus_one": 0.007746842415744304
+      },
+      "RHEUMATOLOGY": {
+       "n_rows": 403,
+       "ratio_minus_one": -0.08985818672432189
+      },
+      "SPORTS MEDICINE": {
+       "n_rows": 463,
+       "ratio_minus_one": 0.024806644108873677
+      }
+     },
+     "ratio_minus_one": 0.033015004675211124,
+     "slope": 0.9449893175632079
+    },
+    "logistic": {
+     "by_size": {
+      "1000 and over": {
+       "n_rows": 957,
+       "ratio_minus_one": 0.026607497844785
+      },
+      "200 to 999": {
+       "n_rows": 1324,
+       "ratio_minus_one": 0.07547398448533138
+      },
+      "50 to 199": {
+       "n_rows": 1966,
+       "ratio_minus_one": 0.014456885838097788
+      },
+      "under 50": {
+       "n_rows": 1027,
+       "ratio_minus_one": -0.06328741831779483
+      }
+     },
+     "by_specialty": {
+      "ALLERGY": {
+       "n_rows": 1,
+       "ratio_minus_one": null
+      },
+      "ANESTHESIOLOGY": {
+       "n_rows": 386,
+       "ratio_minus_one": 0.189770471270164
+      },
+      "EMERGENCY MEDICINE": {
+       "n_rows": 24,
+       "ratio_minus_one": 0.2689675172390633
+      },
+      "FAMILY PRACTICE": {
+       "n_rows": 444,
+       "ratio_minus_one": -0.12756131049070263
+      },
+      "GENERAL SURGERY": {
+       "n_rows": 33,
+       "ratio_minus_one": 0.11360334645407355
+      },
+      "INTERNAL MEDICINE": {
+       "n_rows": 438,
+       "ratio_minus_one": 1.043981028841571
+      },
+      "NURSE PRACTITIONER": {
+       "n_rows": 526,
+       "ratio_minus_one": 0.11361738956499812
+      },
+      "ORTHO SURG OF SPINE": {
+       "n_rows": 8,
+       "ratio_minus_one": -0.23252563015103522
+      },
+      "ORTHOPEDIC SURGERY": {
+       "n_rows": 531,
+       "ratio_minus_one": 0.03767571227604716
+      },
+      "OSTEOPATHIC MEDICINE": {
+       "n_rows": 520,
+       "ratio_minus_one": 0.1464697371083694
+      },
+      "OTHER": {
+       "n_rows": 89,
+       "ratio_minus_one": -0.18514006396860638
+      },
+      "OTHER SURGERY": {
+       "n_rows": 4,
+       "ratio_minus_one": null
+      },
+      "PAIN MEDICINE": {
+       "n_rows": 412,
+       "ratio_minus_one": -0.22944465828011595
+      },
+      "PEDIATRICS": {
+       "n_rows": 19,
+       "ratio_minus_one": -0.20732345607900926
+      },
+      "PHYSICAL MEDICINE & REHAB": {
+       "n_rows": 442,
+       "ratio_minus_one": -0.026637688847445107
+      },
+      "PHYSICIAN ASSISTANT": {
+       "n_rows": 531,
+       "ratio_minus_one": 0.002704213527940924
+      },
+      "RHEUMATOLOGY": {
+       "n_rows": 403,
+       "ratio_minus_one": 0.057430943566525006
+      },
+      "SPORTS MEDICINE": {
+       "n_rows": 463,
+       "ratio_minus_one": 0.037945938844242466
+      }
+     },
+     "ratio_minus_one": 0.03457880684809389,
+     "slope": 0.9462395457924145
+    },
+    "rf": {
+     "by_size": {
+      "1000 and over": {
+       "n_rows": 957,
+       "ratio_minus_one": 0.039788981084064146
+      },
+      "200 to 999": {
+       "n_rows": 1324,
+       "ratio_minus_one": 0.057860113132168545
+      },
+      "50 to 199": {
+       "n_rows": 1966,
+       "ratio_minus_one": 0.03299013709996235
+      },
+      "under 50": {
+       "n_rows": 1027,
+       "ratio_minus_one": -0.10123159268921356
+      }
+     },
+     "by_specialty": {
+      "ALLERGY": {
+       "n_rows": 1,
+       "ratio_minus_one": null
+      },
+      "ANESTHESIOLOGY": {
+       "n_rows": 386,
+       "ratio_minus_one": 0.3725411104718679
+      },
+      "EMERGENCY MEDICINE": {
+       "n_rows": 24,
+       "ratio_minus_one": 0.3247344757415722
+      },
+      "FAMILY PRACTICE": {
+       "n_rows": 444,
+       "ratio_minus_one": -0.13710267279938326
+      },
+      "GENERAL SURGERY": {
+       "n_rows": 33,
+       "ratio_minus_one": 0.10928214938867087
+      },
+      "INTERNAL MEDICINE": {
+       "n_rows": 438,
+       "ratio_minus_one": 0.6899345910037249
+      },
+      "NURSE PRACTITIONER": {
+       "n_rows": 526,
+       "ratio_minus_one": 0.09925995412026123
+      },
+      "ORTHO SURG OF SPINE": {
+       "n_rows": 8,
+       "ratio_minus_one": -0.38977137590221356
+      },
+      "ORTHOPEDIC SURGERY": {
+       "n_rows": 531,
+       "ratio_minus_one": 0.05590480211209958
+      },
+      "OSTEOPATHIC MEDICINE": {
+       "n_rows": 520,
+       "ratio_minus_one": 0.12501706681529434
+      },
+      "OTHER": {
+       "n_rows": 89,
+       "ratio_minus_one": 0.020303002339129073
+      },
+      "OTHER SURGERY": {
+       "n_rows": 4,
+       "ratio_minus_one": null
+      },
+      "PAIN MEDICINE": {
+       "n_rows": 412,
+       "ratio_minus_one": -0.1775286008247765
+      },
+      "PEDIATRICS": {
+       "n_rows": 19,
+       "ratio_minus_one": -0.732264246641837
+      },
+      "PHYSICAL MEDICINE & REHAB": {
+       "n_rows": 442,
+       "ratio_minus_one": -0.042031149158742176
+      },
+      "PHYSICIAN ASSISTANT": {
+       "n_rows": 531,
+       "ratio_minus_one": 0.0172438849732115
+      },
+      "RHEUMATOLOGY": {
+       "n_rows": 403,
+       "ratio_minus_one": 0.05169504725818297
+      },
+      "SPORTS MEDICINE": {
+       "n_rows": 463,
+       "ratio_minus_one": 0.039520620643506144
+      }
+     },
+     "ratio_minus_one": 0.04143793700201903,
+     "slope": 0.9474823809414947
+    }
+   },
+   "horizon": 3,
+   "n_paired_rows": 8235,
+   "scenarios": {
+    "covid_removed": {
+     "baseline_log_loss": {
+      "last_month": 0.09806557058064526,
+      "market": 0.10020138547541725,
+      "segment_history": 0.09916779184463463,
+      "specialty_history": 0.10062800110654503
+     },
+     "best_baseline": "last_month",
+     "horizon": 3,
+     "lower_percentile": 0.8333333333333334,
+     "models": {
+      "gbm": {
+       "estimate": 0.00031419999947458754,
+       "high": 0.000393915444402533,
+       "log_loss": 0.09775137058117067,
+       "low": 0.00024223922883917607,
+       "months_better": 40,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.003203978701334347,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.00031333640749994784,
+       "high": 0.0003928293066786135,
+       "log_loss": 0.09775223417314531,
+       "low": 0.0002342747302710208,
+       "months_better": 41,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.0031951724304940675,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.000271419637577347,
+       "high": 0.0003502723498450529,
+       "log_loss": 0.09779415094306791,
+       "low": 0.0001944256034456827,
+       "months_better": 39,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.0027677362806362523,
+       "share_positive": 1.0
+      }
+     },
+     "n_test_months": 44,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "gbm is not clearly better than logistic"
+    },
+    "dip_2024_removed": {
+     "baseline_log_loss": {
+      "last_month": 0.09824843517264514,
+      "market": 0.10034417802816988,
+      "segment_history": 0.09932595567987555,
+      "specialty_history": 0.10077685833572182
+     },
+     "best_baseline": "last_month",
+     "horizon": 3,
+     "lower_percentile": 0.8333333333333334,
+     "models": {
+      "gbm": {
+       "estimate": 0.00029152437215028415,
+       "high": 0.00036691061351255155,
+       "log_loss": 0.09795691080049486,
+       "low": 0.00021763772267233323,
+       "months_better": 37,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.00296721644103551,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.0003053809091807663,
+       "high": 0.000383536685246315,
+       "log_loss": 0.09794305426346438,
+       "low": 0.000235231147056725,
+       "months_better": 36,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.0031082521430915587,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.00027229579209767096,
+       "high": 0.0003461068272273278,
+       "log_loss": 0.09797613938054747,
+       "low": 0.00019711383620395784,
+       "months_better": 36,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.00277150258545273,
+       "share_positive": 1.0
+      }
+     },
+     "n_test_months": 39,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "best score"
+    },
+    "main": {
+     "baseline_log_loss": {
+      "last_month": 0.09806557058064526,
+      "market": 0.10020138547541725,
+      "segment_history": 0.09916779184463463,
+      "specialty_history": 0.10062800110654503
+     },
+     "best_baseline": "last_month",
+     "horizon": 3,
+     "lower_percentile": 0.8333333333333334,
+     "models": {
+      "gbm": {
+       "estimate": 0.00031419999947458754,
+       "high": 0.000393915444402533,
+       "log_loss": 0.09775137058117067,
+       "low": 0.00024223922883917607,
+       "months_better": 40,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.003203978701334347,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.00031333640749994784,
+       "high": 0.0003928293066786135,
+       "log_loss": 0.09775223417314531,
+       "low": 0.0002342747302710208,
+       "months_better": 41,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.0031951724304940675,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.000271419637577347,
+       "high": 0.0003502723498450529,
+       "log_loss": 0.09779415094306791,
+       "low": 0.0001944256034456827,
+       "months_better": 39,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.0027677362806362523,
+       "share_positive": 1.0
+      }
+     },
+     "n_test_months": 44,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "gbm is not clearly better than logistic"
+    },
+    "pediatrics_removed": {
+     "baseline_log_loss": {
+      "last_month": 0.09799433158884849,
+      "market": 0.10001025043366171,
+      "segment_history": 0.09909510630667187,
+      "specialty_history": 0.10054436865340838
+     },
+     "best_baseline": "last_month",
+     "horizon": 3,
+     "lower_percentile": 0.8333333333333334,
+     "models": {
+      "gbm": {
+       "estimate": 0.00032726427039342365,
+       "high": 0.00041036898467156476,
+       "log_loss": 0.09766706731845506,
+       "low": 0.00025101829046958837,
+       "months_better": 40,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.00333962449753232,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.0003169026980306966,
+       "high": 0.0003947182169750327,
+       "log_loss": 0.09767742889081779,
+       "low": 0.00024123257279477285,
+       "months_better": 41,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.0032338880514060195,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.00030854113048997545,
+       "high": 0.00038754143169943795,
+       "log_loss": 0.09768579045835851,
+       "low": 0.00023194898858066638,
+       "months_better": 40,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.00314856099824744,
+       "share_positive": 1.0
+      }
+     },
+     "n_test_months": 44,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "gbm is not clearly better than logistic"
+    }
+   }
+  },
+  "6": {
+   "calibration": {
+    "gbm": {
+     "by_size": {
+      "1000 and over": {
+       "n_rows": 887,
+       "ratio_minus_one": 0.0852303141156272
+      },
+      "200 to 999": {
+       "n_rows": 1225,
+       "ratio_minus_one": 0.12448716491603284
+      },
+      "50 to 199": {
+       "n_rows": 1845,
+       "ratio_minus_one": 0.047311814765174987
+      },
+      "under 50": {
+       "n_rows": 950,
+       "ratio_minus_one": -0.14242451635451836
+      }
+     },
+     "by_specialty": {
+      "ANESTHESIOLOGY": {
+       "n_rows": 361,
+       "ratio_minus_one": 0.2878921556991816
+      },
+      "EMERGENCY MEDICINE": {
+       "n_rows": 16,
+       "ratio_minus_one": 0.7315948118565103
+      },
+      "FAMILY PRACTICE": {
+       "n_rows": 414,
+       "ratio_minus_one": -0.21575494008857887
+      },
+      "GENERAL SURGERY": {
+       "n_rows": 33,
+       "ratio_minus_one": -0.1756123545888444
+      },
+      "INTERNAL MEDICINE": {
+       "n_rows": 408,
+       "ratio_minus_one": 1.3819976251513868
+      },
+      "NURSE PRACTITIONER": {
+       "n_rows": 490,
+       "ratio_minus_one": 0.22705834953124993
+      },
+      "ORTHO SURG OF SPINE": {
+       "n_rows": 6,
+       "ratio_minus_one": null
+      },
+      "ORTHOPEDIC SURGERY": {
+       "n_rows": 495,
+       "ratio_minus_one": 0.1158984205103426
+      },
+      "OSTEOPATHIC MEDICINE": {
+       "n_rows": 485,
+       "ratio_minus_one": 0.21089827293964603
+      },
+      "OTHER": {
+       "n_rows": 83,
+       "ratio_minus_one": 0.43739399501337606
+      },
+      "OTHER SURGERY": {
+       "n_rows": 4,
+       "ratio_minus_one": null
+      },
+      "PAIN MEDICINE": {
+       "n_rows": 384,
+       "ratio_minus_one": -0.30412583053052245
+      },
+      "PEDIATRICS": {
+       "n_rows": 16,
+       "ratio_minus_one": -0.6981973243032983
+      },
+      "PHYSICAL MEDICINE & REHAB": {
+       "n_rows": 412,
+       "ratio_minus_one": 0.03659997996037756
+      },
+      "PHYSICIAN ASSISTANT": {
+       "n_rows": 495,
+       "ratio_minus_one": 0.034242623008948314
+      },
+      "RHEUMATOLOGY": {
+       "n_rows": 376,
+       "ratio_minus_one": -0.11810138129079972
+      },
+      "SPORTS MEDICINE": {
+       "n_rows": 429,
+       "ratio_minus_one": 0.08280312328425232
+      }
+     },
+     "ratio_minus_one": 0.08802533328223805,
+     "slope": 0.8722911436715116
+    },
+    "logistic": {
+     "by_size": {
+      "1000 and over": {
+       "n_rows": 887,
+       "ratio_minus_one": 0.10400697685221005
+      },
+      "200 to 999": {
+       "n_rows": 1225,
+       "ratio_minus_one": 0.1773160099764175
+      },
+      "50 to 199": {
+       "n_rows": 1845,
+       "ratio_minus_one": 0.06865308868837716
+      },
+      "under 50": {
+       "n_rows": 950,
+       "ratio_minus_one": -0.0386298464042949
+      }
+     },
+     "by_specialty": {
+      "ANESTHESIOLOGY": {
+       "n_rows": 361,
+       "ratio_minus_one": 0.3766406847029957
+      },
+      "EMERGENCY MEDICINE": {
+       "n_rows": 16,
+       "ratio_minus_one": 0.5736743711547199
+      },
+      "FAMILY PRACTICE": {
+       "n_rows": 414,
+       "ratio_minus_one": -0.16052190502089625
+      },
+      "GENERAL SURGERY": {
+       "n_rows": 33,
+       "ratio_minus_one": 0.18478048161347238
+      },
+      "INTERNAL MEDICINE": {
+       "n_rows": 408,
+       "ratio_minus_one": 2.070878830214178
+      },
+      "NURSE PRACTITIONER": {
+       "n_rows": 490,
+       "ratio_minus_one": 0.2258757948001071
+      },
+      "ORTHO SURG OF SPINE": {
+       "n_rows": 6,
+       "ratio_minus_one": null
+      },
+      "ORTHOPEDIC SURGERY": {
+       "n_rows": 495,
+       "ratio_minus_one": 0.14940303430063584
+      },
+      "OSTEOPATHIC MEDICINE": {
+       "n_rows": 485,
+       "ratio_minus_one": 0.3140780773618288
+      },
+      "OTHER": {
+       "n_rows": 83,
+       "ratio_minus_one": 0.18848110908796367
+      },
+      "OTHER SURGERY": {
+       "n_rows": 4,
+       "ratio_minus_one": null
+      },
+      "PAIN MEDICINE": {
+       "n_rows": 384,
+       "ratio_minus_one": -0.2787335429712037
+      },
+      "PEDIATRICS": {
+       "n_rows": 16,
+       "ratio_minus_one": -0.3691287159030898
+      },
+      "PHYSICAL MEDICINE & REHAB": {
+       "n_rows": 412,
+       "ratio_minus_one": -0.006019709539733964
+      },
+      "PHYSICIAN ASSISTANT": {
+       "n_rows": 495,
+       "ratio_minus_one": 0.043620202350729276
+      },
+      "RHEUMATOLOGY": {
+       "n_rows": 376,
+       "ratio_minus_one": 0.16190487600927317
+      },
+      "SPORTS MEDICINE": {
+       "n_rows": 429,
+       "ratio_minus_one": 0.13684960170841243
+      }
+     },
+     "ratio_minus_one": 0.11474810408213143,
+     "slope": 0.9623785972760255
+    },
+    "rf": {
+     "by_size": {
+      "1000 and over": {
+       "n_rows": 887,
+       "ratio_minus_one": 0.08234354292295354
+      },
+      "200 to 999": {
+       "n_rows": 1225,
+       "ratio_minus_one": 0.10800386172658216
+      },
+      "50 to 199": {
+       "n_rows": 1845,
+       "ratio_minus_one": 0.07274765674092465
+      },
+      "under 50": {
+       "n_rows": 950,
+       "ratio_minus_one": -0.059252634162374584
+      }
+     },
+     "by_specialty": {
+      "ANESTHESIOLOGY": {
+       "n_rows": 361,
+       "ratio_minus_one": 0.5239366309593876
+      },
+      "EMERGENCY MEDICINE": {
+       "n_rows": 16,
+       "ratio_minus_one": 0.7492740931852209
+      },
+      "FAMILY PRACTICE": {
+       "n_rows": 414,
+       "ratio_minus_one": -0.21295909311668182
+      },
+      "GENERAL SURGERY": {
+       "n_rows": 33,
+       "ratio_minus_one": 0.12967023139299938
+      },
+      "INTERNAL MEDICINE": {
+       "n_rows": 408,
+       "ratio_minus_one": 1.558762935442068
+      },
+      "NURSE PRACTITIONER": {
+       "n_rows": 490,
+       "ratio_minus_one": 0.17937857682380431
+      },
+      "ORTHO SURG OF SPINE": {
+       "n_rows": 6,
+       "ratio_minus_one": null
+      },
+      "ORTHOPEDIC SURGERY": {
+       "n_rows": 495,
+       "ratio_minus_one": 0.11730766640359369
+      },
+      "OSTEOPATHIC MEDICINE": {
+       "n_rows": 485,
+       "ratio_minus_one": 0.21724813155023837
+      },
+      "OTHER": {
+       "n_rows": 83,
+       "ratio_minus_one": 0.7595311217487455
+      },
+      "OTHER SURGERY": {
+       "n_rows": 4,
+       "ratio_minus_one": null
+      },
+      "PAIN MEDICINE": {
+       "n_rows": 384,
+       "ratio_minus_one": -0.2600017178425721
+      },
+      "PEDIATRICS": {
+       "n_rows": 16,
+       "ratio_minus_one": -0.7713835217860256
+      },
+      "PHYSICAL MEDICINE & REHAB": {
+       "n_rows": 412,
+       "ratio_minus_one": -0.005046135420263553
+      },
+      "PHYSICIAN ASSISTANT": {
+       "n_rows": 495,
+       "ratio_minus_one": 0.03299395563672447
+      },
+      "RHEUMATOLOGY": {
+       "n_rows": 376,
+       "ratio_minus_one": 0.028922632734238896
+      },
+      "SPORTS MEDICINE": {
+       "n_rows": 429,
+       "ratio_minus_one": 0.11534245405881771
+      }
+     },
+     "ratio_minus_one": 0.0853498474780543,
+     "slope": 0.955837779459063
+    }
+   },
+   "horizon": 6,
+   "n_paired_rows": 7868,
+   "scenarios": {
+    "covid_removed": {
+     "baseline_log_loss": {
+      "last_month": 0.09612924260408585,
+      "market": 0.09801240828873375,
+      "segment_history": 0.09724271378750728,
+      "specialty_history": 0.09865240017444951
+     },
+     "best_baseline": "last_month",
+     "horizon": 6,
+     "lower_percentile": 0.8333333333333334,
+     "models": {
+      "gbm": {
+       "estimate": 0.00024165551952341768,
+       "high": 0.00038992044302275,
+       "log_loss": 0.09588758708456244,
+       "low": 9.059297959354863e-05,
+       "months_better": 31,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.00251386064195565,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.0001735505303245427,
+       "high": 0.00033472448796446354,
+       "log_loss": 0.09595569207376131,
+       "low": -1.1652953092899484e-06,
+       "months_better": 29,
+       "n_valid": 2000,
+       "promoted": false,
+       "relative_gain": 0.0018053874723565767,
+       "share_positive": 0.99
+      },
+      "rf": {
+       "estimate": 0.00023103843858258977,
+       "high": 0.00035753916938854684,
+       "log_loss": 0.09589820416550326,
+       "low": 0.00011420642009185103,
+       "months_better": 31,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.002403414739613997,
+       "share_positive": 1.0
+      }
+     },
+     "n_test_months": 41,
+     "promoted": [
+      "gbm",
+      "rf"
+     ],
+     "serving": "gbm",
+     "serving_is_baseline": false,
+     "serving_reason": "best score"
+    },
+    "dip_2024_removed": {
+     "baseline_log_loss": {
+      "last_month": 0.09605443837811645,
+      "market": 0.09789790245604738,
+      "segment_history": 0.09716775914383206,
+      "specialty_history": 0.09856432625560772
+     },
+     "best_baseline": "last_month",
+     "horizon": 6,
+     "lower_percentile": 0.8333333333333334,
+     "models": {
+      "gbm": {
+       "estimate": 0.0002347511236104466,
+       "high": 0.000368235869080865,
+       "log_loss": 0.095819687254506,
+       "low": 8.75044534443016e-05,
+       "months_better": 26,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.0024439383288708985,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.00014893705715647576,
+       "high": 0.0002944002605496764,
+       "log_loss": 0.09590550132095997,
+       "low": -2.2099409590084613e-05,
+       "months_better": 24,
+       "n_valid": 2000,
+       "promoted": false,
+       "relative_gain": 0.0015505484147456873,
+       "share_positive": 0.9785
+      },
+      "rf": {
+       "estimate": 0.00023959420598251846,
+       "high": 0.00034429077209143454,
+       "log_loss": 0.09581484417213393,
+       "low": 0.00012331295798240425,
+       "months_better": 28,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.002494358511986302,
+       "share_positive": 1.0
+      }
+     },
+     "n_test_months": 36,
+     "promoted": [
+      "gbm",
+      "rf"
+     ],
+     "serving": "gbm",
+     "serving_is_baseline": false,
+     "serving_reason": "rf is not clearly better than gbm"
+    },
+    "main": {
+     "baseline_log_loss": {
+      "last_month": 0.09612924260408585,
+      "market": 0.09801240828873375,
+      "segment_history": 0.09724271378750728,
+      "specialty_history": 0.09865240017444951
+     },
+     "best_baseline": "last_month",
+     "horizon": 6,
+     "lower_percentile": 0.8333333333333334,
+     "models": {
+      "gbm": {
+       "estimate": 0.00024165551952341768,
+       "high": 0.00038992044302275,
+       "log_loss": 0.09588758708456244,
+       "low": 9.059297959354863e-05,
+       "months_better": 31,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.00251386064195565,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.0001735505303245427,
+       "high": 0.00033472448796446354,
+       "log_loss": 0.09595569207376131,
+       "low": -1.1652953092899484e-06,
+       "months_better": 29,
+       "n_valid": 2000,
+       "promoted": false,
+       "relative_gain": 0.0018053874723565767,
+       "share_positive": 0.99
+      },
+      "rf": {
+       "estimate": 0.00023103843858258977,
+       "high": 0.00035753916938854684,
+       "log_loss": 0.09589820416550326,
+       "low": 0.00011420642009185103,
+       "months_better": 31,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.002403414739613997,
+       "share_positive": 1.0
+      }
+     },
+     "n_test_months": 41,
+     "promoted": [
+      "gbm",
+      "rf"
+     ],
+     "serving": "gbm",
+     "serving_is_baseline": false,
+     "serving_reason": "best score"
+    },
+    "pediatrics_removed": {
+     "baseline_log_loss": {
+      "last_month": 0.09606681512856827,
+      "market": 0.09784484974527395,
+      "segment_history": 0.0971796262104222,
+      "specialty_history": 0.0985782069476273
+     },
+     "best_baseline": "last_month",
+     "horizon": 6,
+     "lower_percentile": 0.8333333333333334,
+     "models": {
+      "gbm": {
+       "estimate": 0.000279682914760479,
+       "high": 0.0004248281381256851,
+       "log_loss": 0.09578713221380779,
+       "low": 0.00012285680454727002,
+       "months_better": 31,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.0029113374309970973,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.00017893315109211716,
+       "high": 0.00034242775163589867,
+       "log_loss": 0.09588788197747615,
+       "low": 2.3987686451860244e-06,
+       "months_better": 29,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.0018625906443619175,
+       "share_positive": 0.9925
+      },
+      "rf": {
+       "estimate": 0.0002685718383449581,
+       "high": 0.00038943568998353503,
+       "log_loss": 0.09579824329022331,
+       "low": 0.000144668789497415,
+       "months_better": 31,
+       "n_valid": 2000,
+       "promoted": true,
+       "relative_gain": 0.002795677549896108,
+       "share_positive": 1.0
+      }
+     },
+     "n_test_months": 41,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "gbm",
+     "serving_is_baseline": false,
+     "serving_reason": "best score"
+    }
+   }
+  }
+ },
+ "T3": {
+  "1": {
+   "horizon": 1,
+   "scenarios": {
+    "covid_removed": {
+     "best_baseline": "small_segment",
+     "decline_share": 0.2320675105485232,
+     "horizon": 1,
+     "lower_percentile": 1.6666666666666667,
+     "methods": {
+      "always_alert": {
+       "f1": 0.3767123287671233,
+       "n_alerts": 3081,
+       "n_positive": 715,
+       "n_rows": 3081,
+       "pr_auc": 0.2320675105485232,
+       "precision": 0.2320675105485232,
+       "recall": 1.0
+      },
+      "gbm": {
+       "f1": 0.5295429208472687,
+       "n_alerts": 1079,
+       "n_positive": 715,
+       "n_rows": 3081,
+       "pr_auc": 0.5256051196954461,
+       "precision": 0.4402224281742354,
+       "recall": 0.6643356643356644
+      },
+      "logistic": {
+       "f1": 0.5543288785589774,
+       "n_alerts": 1006,
+       "n_positive": 715,
+       "n_rows": 3081,
+       "pr_auc": 0.5366543683303188,
+       "precision": 0.474155069582505,
+       "recall": 0.6671328671328671
+      },
+      "recent_drop": {
+       "f1": 0.3767123287671233,
+       "n_alerts": 3081,
+       "n_positive": 715,
+       "n_rows": 3081,
+       "pr_auc": 0.1498724111949181,
+       "precision": 0.2320675105485232,
+       "recall": 1.0
+      },
+      "rf": {
+       "f1": 0.5277777777777778,
+       "n_alerts": 941,
+       "n_positive": 715,
+       "n_rows": 3081,
+       "pr_auc": 0.50606234898445,
+       "precision": 0.46439957492029754,
+       "recall": 0.6111888111888112
+      },
+      "small_segment": {
+       "f1": 0.45874125874125876,
+       "n_alerts": 1430,
+       "n_positive": 715,
+       "n_rows": 3081,
+       "pr_auc": 0.3706090716193331,
+       "precision": 0.34405594405594403,
+       "recall": 0.6881118881118881
+      }
+     },
+     "models": {
+      "gbm": {
+       "estimate": 0.154996048076113,
+       "high": 0.19355386062929178,
+       "low": 0.1176996862334602,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.16604529671098567,
+       "high": 0.19987803034605245,
+       "low": 0.13065469433845395,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.13545327736511692,
+       "high": 0.16856454106528512,
+       "low": 0.09998142190732709,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      }
+     },
+     "n_positive": 715,
+     "n_rows": 3081,
+     "n_test_months": 46,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "best score"
+    },
+    "dip_2024_removed": {
+     "best_baseline": "small_segment",
+     "decline_share": 0.23235613463626492,
+     "horizon": 1,
+     "lower_percentile": 1.6666666666666667,
+     "methods": {
+      "always_alert": {
+       "f1": 0.37709251101321584,
+       "n_alerts": 2763,
+       "n_positive": 642,
+       "n_rows": 2763,
+       "pr_auc": 0.23235613463626492,
+       "precision": 0.23235613463626492,
+       "recall": 1.0
+      },
+      "gbm": {
+       "f1": 0.5419354838709678,
+       "n_alerts": 1063,
+       "n_positive": 642,
+       "n_rows": 2763,
+       "pr_auc": 0.5191229818362928,
+       "precision": 0.43461900282220134,
+       "recall": 0.719626168224299
+      },
+      "logistic": {
+       "f1": 0.549800796812749,
+       "n_alerts": 864,
+       "n_positive": 642,
+       "n_rows": 2763,
+       "pr_auc": 0.5303107058832336,
+       "precision": 0.4791666666666667,
+       "recall": 0.6448598130841121
+      },
+      "recent_drop": {
+       "f1": 0.37709251101321584,
+       "n_alerts": 2763,
+       "n_positive": 642,
+       "n_rows": 2763,
+       "pr_auc": 0.15074457443719574,
+       "precision": 0.23235613463626492,
+       "recall": 1.0
+      },
+      "rf": {
+       "f1": 0.5151515151515151,
+       "n_alerts": 876,
+       "n_positive": 642,
+       "n_rows": 2763,
+       "pr_auc": 0.49318075196105016,
+       "precision": 0.4463470319634703,
+       "recall": 0.6090342679127726
+      },
+      "small_segment": {
+       "f1": 0.45811240721102864,
+       "n_alerts": 1244,
+       "n_positive": 642,
+       "n_rows": 2763,
+       "pr_auc": 0.3726860329393699,
+       "precision": 0.34726688102893893,
+       "recall": 0.6728971962616822
+      }
+     },
+     "models": {
+      "gbm": {
+       "estimate": 0.14643694889692288,
+       "high": 0.18252889291944605,
+       "low": 0.10825405932910502,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.15762467294386368,
+       "high": 0.1922907156456273,
+       "low": 0.11826765367847542,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.12049471902168024,
+       "high": 0.15653438795403835,
+       "low": 0.0790221199548268,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      }
+     },
+     "n_positive": 642,
+     "n_rows": 2763,
+     "n_test_months": 41,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "best score"
+    },
+    "fall_20": {
+     "best_baseline": "small_segment",
+     "decline_share": 0.31678026614735477,
+     "horizon": 1,
+     "lower_percentile": 1.6666666666666667,
+     "methods": {
+      "always_alert": {
+       "f1": 0.4811437022430367,
+       "n_alerts": 3081,
+       "n_positive": 976,
+       "n_rows": 3081,
+       "pr_auc": 0.31678026614735477,
+       "precision": 0.31678026614735477,
+       "recall": 1.0
+      },
+      "gbm": {
+       "f1": 0.5783034257748777,
+       "n_alerts": 1476,
+       "n_positive": 976,
+       "n_rows": 3081,
+       "pr_auc": 0.57577316445418,
+       "precision": 0.4803523035230352,
+       "recall": 0.7264344262295082
+      },
+      "logistic": {
+       "f1": 0.5967611336032389,
+       "n_alerts": 1494,
+       "n_positive": 976,
+       "n_rows": 3081,
+       "pr_auc": 0.5982576114033433,
+       "precision": 0.4933065595716198,
+       "recall": 0.7551229508196722
+      },
+      "recent_drop": {
+       "f1": 0.4811437022430367,
+       "n_alerts": 3081,
+       "n_positive": 976,
+       "n_rows": 3081,
+       "pr_auc": 0.21231792273004213,
+       "precision": 0.31678026614735477,
+       "recall": 1.0
+      },
+      "rf": {
+       "f1": 0.5607184693479109,
+       "n_alerts": 1585,
+       "n_positive": 976,
+       "n_rows": 3081,
+       "pr_auc": 0.5529010302460625,
+       "precision": 0.4529968454258675,
+       "recall": 0.735655737704918
+      },
+      "small_segment": {
+       "f1": 0.5010006671114076,
+       "n_alerts": 2022,
+       "n_positive": 976,
+       "n_rows": 3081,
+       "pr_auc": 0.42047166978346084,
+       "precision": 0.3714144411473788,
+       "recall": 0.7694672131147541
+      }
+     },
+     "models": {
+      "gbm": {
+       "estimate": 0.1553014946707192,
+       "high": 0.18827519895735417,
+       "low": 0.12125360255333528,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.17778594161988248,
+       "high": 0.20499611642928617,
+       "low": 0.14863751243780576,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.13242936046260168,
+       "high": 0.16401254092368137,
+       "low": 0.09813777754930277,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      }
+     },
+     "n_positive": 976,
+     "n_rows": 3081,
+     "n_test_months": 46,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "best score"
+    },
+    "fall_50": {
+     "best_baseline": "small_segment",
+     "decline_share": 0.1210645894190198,
+     "horizon": 1,
+     "lower_percentile": 1.6666666666666667,
+     "methods": {
+      "always_alert": {
+       "f1": 0.21598147075854082,
+       "n_alerts": 3081,
+       "n_positive": 373,
+       "n_rows": 3081,
+       "pr_auc": 0.1210645894190198,
+       "precision": 0.1210645894190198,
+       "recall": 1.0
+      },
+      "gbm": {
+       "f1": 0.4546402502606882,
+       "n_alerts": 586,
+       "n_positive": 373,
+       "n_rows": 3081,
+       "pr_auc": 0.4210455698000859,
+       "precision": 0.3720136518771331,
+       "recall": 0.5844504021447721
+      },
+      "logistic": {
+       "f1": 0.43846153846153846,
+       "n_alerts": 667,
+       "n_positive": 373,
+       "n_rows": 3081,
+       "pr_auc": 0.4550530906286358,
+       "precision": 0.34182908545727136,
+       "recall": 0.6112600536193029
+      },
+      "recent_drop": {
+       "f1": 0.21598147075854082,
+       "n_alerts": 3081,
+       "n_positive": 373,
+       "n_rows": 3081,
+       "pr_auc": 0.077937836672901,
+       "precision": 0.1210645894190198,
+       "recall": 1.0
+      },
+      "rf": {
+       "f1": 0.45161290322580644,
+       "n_alerts": 433,
+       "n_positive": 373,
+       "n_rows": 3081,
+       "pr_auc": 0.4039715979326837,
+       "precision": 0.42032332563510394,
+       "recall": 0.4879356568364611
+      },
+      "small_segment": {
+       "f1": 0.3708812260536398,
+       "n_alerts": 932,
+       "n_positive": 373,
+       "n_rows": 3081,
+       "pr_auc": 0.26810111575897494,
+       "precision": 0.259656652360515,
+       "recall": 0.6487935656836461
+      }
+     },
+     "models": {
+      "gbm": {
+       "estimate": 0.15294445404111096,
+       "high": 0.19812172975303022,
+       "low": 0.10875377322531936,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.18695197486966086,
+       "high": 0.23060479580752113,
+       "low": 0.13771609220715048,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.13587048217370878,
+       "high": 0.18612356495691376,
+       "low": 0.08935744164605958,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      }
+     },
+     "n_positive": 373,
+     "n_rows": 3081,
+     "n_test_months": 46,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "best score"
+    },
+    "main": {
+     "best_baseline": "small_segment",
+     "decline_share": 0.2320675105485232,
+     "horizon": 1,
+     "lower_percentile": 1.6666666666666667,
+     "methods": {
+      "always_alert": {
+       "f1": 0.3767123287671233,
+       "n_alerts": 3081,
+       "n_positive": 715,
+       "n_rows": 3081,
+       "pr_auc": 0.2320675105485232,
+       "precision": 0.2320675105485232,
+       "recall": 1.0
+      },
+      "gbm": {
+       "f1": 0.5295429208472687,
+       "n_alerts": 1079,
+       "n_positive": 715,
+       "n_rows": 3081,
+       "pr_auc": 0.5256051196954461,
+       "precision": 0.4402224281742354,
+       "recall": 0.6643356643356644
+      },
+      "logistic": {
+       "f1": 0.5543288785589774,
+       "n_alerts": 1006,
+       "n_positive": 715,
+       "n_rows": 3081,
+       "pr_auc": 0.5366543683303188,
+       "precision": 0.474155069582505,
+       "recall": 0.6671328671328671
+      },
+      "recent_drop": {
+       "f1": 0.3767123287671233,
+       "n_alerts": 3081,
+       "n_positive": 715,
+       "n_rows": 3081,
+       "pr_auc": 0.1498724111949181,
+       "precision": 0.2320675105485232,
+       "recall": 1.0
+      },
+      "rf": {
+       "f1": 0.5277777777777778,
+       "n_alerts": 941,
+       "n_positive": 715,
+       "n_rows": 3081,
+       "pr_auc": 0.50606234898445,
+       "precision": 0.46439957492029754,
+       "recall": 0.6111888111888112
+      },
+      "small_segment": {
+       "f1": 0.45874125874125876,
+       "n_alerts": 1430,
+       "n_positive": 715,
+       "n_rows": 3081,
+       "pr_auc": 0.3706090716193331,
+       "precision": 0.34405594405594403,
+       "recall": 0.6881118881118881
+      }
+     },
+     "models": {
+      "gbm": {
+       "estimate": 0.154996048076113,
+       "high": 0.19355386062929178,
+       "low": 0.1176996862334602,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.16604529671098567,
+       "high": 0.19987803034605245,
+       "low": 0.13065469433845395,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.13545327736511692,
+       "high": 0.16856454106528512,
+       "low": 0.09998142190732709,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      }
+     },
+     "n_positive": 715,
+     "n_rows": 3081,
+     "n_test_months": 46,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "best score"
+    },
+    "pediatrics_removed": {
+     "best_baseline": "small_segment",
+     "decline_share": 0.2320675105485232,
+     "horizon": 1,
+     "lower_percentile": 1.6666666666666667,
+     "methods": {
+      "always_alert": {
+       "f1": 0.3767123287671233,
+       "n_alerts": 3081,
+       "n_positive": 715,
+       "n_rows": 3081,
+       "pr_auc": 0.2320675105485232,
+       "precision": 0.2320675105485232,
+       "recall": 1.0
+      },
+      "gbm": {
+       "f1": 0.5295429208472687,
+       "n_alerts": 1079,
+       "n_positive": 715,
+       "n_rows": 3081,
+       "pr_auc": 0.5256051196954461,
+       "precision": 0.4402224281742354,
+       "recall": 0.6643356643356644
+      },
+      "logistic": {
+       "f1": 0.5543288785589774,
+       "n_alerts": 1006,
+       "n_positive": 715,
+       "n_rows": 3081,
+       "pr_auc": 0.5366543683303188,
+       "precision": 0.474155069582505,
+       "recall": 0.6671328671328671
+      },
+      "recent_drop": {
+       "f1": 0.3767123287671233,
+       "n_alerts": 3081,
+       "n_positive": 715,
+       "n_rows": 3081,
+       "pr_auc": 0.1498724111949181,
+       "precision": 0.2320675105485232,
+       "recall": 1.0
+      },
+      "rf": {
+       "f1": 0.5277777777777778,
+       "n_alerts": 941,
+       "n_positive": 715,
+       "n_rows": 3081,
+       "pr_auc": 0.50606234898445,
+       "precision": 0.46439957492029754,
+       "recall": 0.6111888111888112
+      },
+      "small_segment": {
+       "f1": 0.45874125874125876,
+       "n_alerts": 1430,
+       "n_positive": 715,
+       "n_rows": 3081,
+       "pr_auc": 0.3706090716193331,
+       "precision": 0.34405594405594403,
+       "recall": 0.6881118881118881
+      }
+     },
+     "models": {
+      "gbm": {
+       "estimate": 0.154996048076113,
+       "high": 0.19355386062929178,
+       "low": 0.1176996862334602,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.16604529671098567,
+       "high": 0.19987803034605245,
+       "low": 0.13065469433845395,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.13545327736511692,
+       "high": 0.16856454106528512,
+       "low": 0.09998142190732709,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      }
+     },
+     "n_positive": 715,
+     "n_rows": 3081,
+     "n_test_months": 46,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "best score"
+    }
+   }
+  },
+  "3": {
+   "horizon": 3,
+   "scenarios": {
+    "covid_removed": {
+     "best_baseline": "small_segment",
+     "decline_share": 0.22959701997968168,
+     "horizon": 3,
+     "lower_percentile": 0.8333333333333334,
+     "methods": {
+      "always_alert": {
+       "f1": 0.37345083998898376,
+       "n_alerts": 2953,
+       "n_positive": 678,
+       "n_rows": 2953,
+       "pr_auc": 0.22959701997968168,
+       "precision": 0.22959701997968168,
+       "recall": 1.0
+      },
+      "gbm": {
+       "f1": 0.49745042492917846,
+       "n_alerts": 1087,
+       "n_positive": 678,
+       "n_rows": 2953,
+       "pr_auc": 0.4788098885290041,
+       "precision": 0.40386384544618215,
+       "recall": 0.6474926253687315
+      },
+      "logistic": {
+       "f1": 0.515527950310559,
+       "n_alerts": 1254,
+       "n_positive": 678,
+       "n_rows": 2953,
+       "pr_auc": 0.47795141668907737,
+       "precision": 0.39712918660287083,
+       "recall": 0.7345132743362832
+      },
+      "recent_drop": {
+       "f1": 0.37345083998898376,
+       "n_alerts": 2953,
+       "n_positive": 678,
+       "n_rows": 2953,
+       "pr_auc": 0.15600255493544601,
+       "precision": 0.22959701997968168,
+       "recall": 1.0
+      },
+      "rf": {
+       "f1": 0.48313384113166485,
+       "n_alerts": 1160,
+       "n_positive": 678,
+       "n_rows": 2953,
+       "pr_auc": 0.44003970292968153,
+       "precision": 0.38275862068965516,
+       "recall": 0.6548672566371682
+      },
+      "small_segment": {
+       "f1": 0.4483695652173913,
+       "n_alerts": 1530,
+       "n_positive": 678,
+       "n_rows": 2953,
+       "pr_auc": 0.3538134942419757,
+       "precision": 0.3235294117647059,
+       "recall": 0.7300884955752213
+      }
+     },
+     "models": {
+      "gbm": {
+       "estimate": 0.12499639428702836,
+       "high": 0.17223312581212505,
+       "low": 0.08231398730551015,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.12413792244710165,
+       "high": 0.17368754159942912,
+       "low": 0.08236399947806902,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.08622620868770581,
+       "high": 0.1329169965593283,
+       "low": 0.04700909258170068,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      }
+     },
+     "n_positive": 678,
+     "n_rows": 2953,
+     "n_test_months": 44,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "gbm is not clearly better than logistic"
+    },
+    "dip_2024_removed": {
+     "best_baseline": "small_segment",
+     "decline_share": 0.22477064220183487,
+     "horizon": 3,
+     "lower_percentile": 0.8333333333333334,
+     "methods": {
+      "always_alert": {
+       "f1": 0.36704119850187267,
+       "n_alerts": 2616,
+       "n_positive": 588,
+       "n_rows": 2616,
+       "pr_auc": 0.22477064220183487,
+       "precision": 0.22477064220183487,
+       "recall": 1.0
+      },
+      "gbm": {
+       "f1": 0.509020618556701,
+       "n_alerts": 964,
+       "n_positive": 588,
+       "n_rows": 2616,
+       "pr_auc": 0.4780805108266966,
+       "precision": 0.40975103734439833,
+       "recall": 0.6717687074829932
+      },
+      "logistic": {
+       "f1": 0.520048602673147,
+       "n_alerts": 1058,
+       "n_positive": 588,
+       "n_rows": 2616,
+       "pr_auc": 0.47731014828517637,
+       "precision": 0.4045368620037807,
+       "recall": 0.7278911564625851
+      },
+      "recent_drop": {
+       "f1": 0.36704119850187267,
+       "n_alerts": 2616,
+       "n_positive": 588,
+       "n_rows": 2616,
+       "pr_auc": 0.14944183743092135,
+       "precision": 0.22477064220183487,
+       "recall": 1.0
+      },
+      "rf": {
+       "f1": 0.4934445768772348,
+       "n_alerts": 1090,
+       "n_positive": 588,
+       "n_rows": 2616,
+       "pr_auc": 0.4433422914420757,
+       "precision": 0.3798165137614679,
+       "recall": 0.7040816326530612
+      },
+      "small_segment": {
+       "f1": 0.4477296726504752,
+       "n_alerts": 1306,
+       "n_positive": 588,
+       "n_rows": 2616,
+       "pr_auc": 0.3628018267741744,
+       "precision": 0.32465543644716693,
+       "recall": 0.7210884353741497
+      }
+     },
+     "models": {
+      "gbm": {
+       "estimate": 0.11527868405252223,
+       "high": 0.16461427982123983,
+       "low": 0.06838815404968156,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.11450832151100199,
+       "high": 0.1682364789603141,
+       "low": 0.07020825520265302,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.08054046466790132,
+       "high": 0.12746301602819837,
+       "low": 0.039332524725961354,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      }
+     },
+     "n_positive": 588,
+     "n_rows": 2616,
+     "n_test_months": 39,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "gbm is not clearly better than logistic"
+    },
+    "fall_20": {
+     "best_baseline": "small_segment",
+     "decline_share": 0.31832035218421945,
+     "horizon": 3,
+     "lower_percentile": 0.8333333333333334,
+     "methods": {
+      "always_alert": {
+       "f1": 0.4829180580529155,
+       "n_alerts": 2953,
+       "n_positive": 940,
+       "n_rows": 2953,
+       "pr_auc": 0.31832035218421945,
+       "precision": 0.31832035218421945,
+       "recall": 1.0
+      },
+      "gbm": {
+       "f1": 0.55,
+       "n_alerts": 1740,
+       "n_positive": 940,
+       "n_rows": 2953,
+       "pr_auc": 0.5379460401084095,
+       "precision": 0.4235632183908046,
+       "recall": 0.7840425531914894
+      },
+      "logistic": {
+       "f1": 0.5615327929255711,
+       "n_alerts": 1774,
+       "n_positive": 940,
+       "n_rows": 2953,
+       "pr_auc": 0.5384615007534742,
+       "precision": 0.4295377677564825,
+       "recall": 0.8106382978723404
+      },
+      "recent_drop": {
+       "f1": 0.4825102880658436,
+       "n_alerts": 2948,
+       "n_positive": 940,
+       "n_rows": 2953,
+       "pr_auc": 0.2207934008814277,
+       "precision": 0.3181818181818182,
+       "recall": 0.997872340425532
+      },
+      "rf": {
+       "f1": 0.5238817285822593,
+       "n_alerts": 1698,
+       "n_positive": 940,
+       "n_rows": 2953,
+       "pr_auc": 0.497913505528716,
+       "precision": 0.40694935217903416,
+       "recall": 0.7351063829787234
+      },
+      "small_segment": {
+       "f1": 0.49426063470627957,
+       "n_alerts": 2022,
+       "n_positive": 940,
+       "n_rows": 2953,
+       "pr_auc": 0.4078542966186757,
+       "precision": 0.3620178041543027,
+       "recall": 0.7787234042553192
+      }
+     },
+     "models": {
+      "gbm": {
+       "estimate": 0.1300917434897338,
+       "high": 0.1687315447794684,
+       "low": 0.09098379619648546,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.13060720413479848,
+       "high": 0.16916363980088184,
+       "low": 0.09565023550420643,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.09005920891004027,
+       "high": 0.12544793426073972,
+       "low": 0.05791928077305526,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      }
+     },
+     "n_positive": 940,
+     "n_rows": 2953,
+     "n_test_months": 44,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "best score"
+    },
+    "fall_50": {
+     "best_baseline": "small_segment",
+     "decline_share": 0.12597358618354215,
+     "horizon": 3,
+     "lower_percentile": 0.8333333333333334,
+     "methods": {
+      "always_alert": {
+       "f1": 0.2237593984962406,
+       "n_alerts": 2953,
+       "n_positive": 372,
+       "n_rows": 2953,
+       "pr_auc": 0.12597358618354215,
+       "precision": 0.12597358618354215,
+       "recall": 1.0
+      },
+      "gbm": {
+       "f1": 0.42376237623762375,
+       "n_alerts": 638,
+       "n_positive": 372,
+       "n_rows": 2953,
+       "pr_auc": 0.36336937810292547,
+       "precision": 0.335423197492163,
+       "recall": 0.5752688172043011
+      },
+      "logistic": {
+       "f1": 0.44729064039408867,
+       "n_alerts": 643,
+       "n_positive": 372,
+       "n_rows": 2953,
+       "pr_auc": 0.41865364217230155,
+       "precision": 0.35303265940902023,
+       "recall": 0.6102150537634409
+      },
+      "recent_drop": {
+       "f1": 0.2237593984962406,
+       "n_alerts": 2953,
+       "n_positive": 372,
+       "n_rows": 2953,
+       "pr_auc": 0.08650944983611651,
+       "precision": 0.12597358618354215,
+       "recall": 1.0
+      },
+      "rf": {
+       "f1": 0.3960591133004926,
+       "n_alerts": 643,
+       "n_positive": 372,
+       "n_rows": 2953,
+       "pr_auc": 0.3682845232077419,
+       "precision": 0.31259720062208396,
+       "recall": 0.5403225806451613
+      },
+      "small_segment": {
+       "f1": 0.3815480844409695,
+       "n_alerts": 907,
+       "n_positive": 372,
+       "n_rows": 2953,
+       "pr_auc": 0.26917952847420534,
+       "precision": 0.269018743109151,
+       "recall": 0.6559139784946236
+      }
+     },
+     "models": {
+      "gbm": {
+       "estimate": 0.09418984962872012,
+       "high": 0.16087840509816967,
+       "low": 0.03284256774995898,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.1494741136980962,
+       "high": 0.21860477533625766,
+       "low": 0.08745734399271048,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.09910499473353657,
+       "high": 0.16716398932921472,
+       "low": 0.040945041455002565,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      }
+     },
+     "n_positive": 372,
+     "n_rows": 2953,
+     "n_test_months": 44,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "best score"
+    },
+    "main": {
+     "best_baseline": "small_segment",
+     "decline_share": 0.22959701997968168,
+     "horizon": 3,
+     "lower_percentile": 0.8333333333333334,
+     "methods": {
+      "always_alert": {
+       "f1": 0.37345083998898376,
+       "n_alerts": 2953,
+       "n_positive": 678,
+       "n_rows": 2953,
+       "pr_auc": 0.22959701997968168,
+       "precision": 0.22959701997968168,
+       "recall": 1.0
+      },
+      "gbm": {
+       "f1": 0.49745042492917846,
+       "n_alerts": 1087,
+       "n_positive": 678,
+       "n_rows": 2953,
+       "pr_auc": 0.4788098885290041,
+       "precision": 0.40386384544618215,
+       "recall": 0.6474926253687315
+      },
+      "logistic": {
+       "f1": 0.515527950310559,
+       "n_alerts": 1254,
+       "n_positive": 678,
+       "n_rows": 2953,
+       "pr_auc": 0.47795141668907737,
+       "precision": 0.39712918660287083,
+       "recall": 0.7345132743362832
+      },
+      "recent_drop": {
+       "f1": 0.37345083998898376,
+       "n_alerts": 2953,
+       "n_positive": 678,
+       "n_rows": 2953,
+       "pr_auc": 0.15600255493544601,
+       "precision": 0.22959701997968168,
+       "recall": 1.0
+      },
+      "rf": {
+       "f1": 0.48313384113166485,
+       "n_alerts": 1160,
+       "n_positive": 678,
+       "n_rows": 2953,
+       "pr_auc": 0.44003970292968153,
+       "precision": 0.38275862068965516,
+       "recall": 0.6548672566371682
+      },
+      "small_segment": {
+       "f1": 0.4483695652173913,
+       "n_alerts": 1530,
+       "n_positive": 678,
+       "n_rows": 2953,
+       "pr_auc": 0.3538134942419757,
+       "precision": 0.3235294117647059,
+       "recall": 0.7300884955752213
+      }
+     },
+     "models": {
+      "gbm": {
+       "estimate": 0.12499639428702836,
+       "high": 0.17223312581212505,
+       "low": 0.08231398730551015,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.12413792244710165,
+       "high": 0.17368754159942912,
+       "low": 0.08236399947806902,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.08622620868770581,
+       "high": 0.1329169965593283,
+       "low": 0.04700909258170068,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      }
+     },
+     "n_positive": 678,
+     "n_rows": 2953,
+     "n_test_months": 44,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "gbm is not clearly better than logistic"
+    },
+    "pediatrics_removed": {
+     "best_baseline": "small_segment",
+     "decline_share": 0.22959701997968168,
+     "horizon": 3,
+     "lower_percentile": 0.8333333333333334,
+     "methods": {
+      "always_alert": {
+       "f1": 0.37345083998898376,
+       "n_alerts": 2953,
+       "n_positive": 678,
+       "n_rows": 2953,
+       "pr_auc": 0.22959701997968168,
+       "precision": 0.22959701997968168,
+       "recall": 1.0
+      },
+      "gbm": {
+       "f1": 0.49745042492917846,
+       "n_alerts": 1087,
+       "n_positive": 678,
+       "n_rows": 2953,
+       "pr_auc": 0.4788098885290041,
+       "precision": 0.40386384544618215,
+       "recall": 0.6474926253687315
+      },
+      "logistic": {
+       "f1": 0.515527950310559,
+       "n_alerts": 1254,
+       "n_positive": 678,
+       "n_rows": 2953,
+       "pr_auc": 0.47795141668907737,
+       "precision": 0.39712918660287083,
+       "recall": 0.7345132743362832
+      },
+      "recent_drop": {
+       "f1": 0.37345083998898376,
+       "n_alerts": 2953,
+       "n_positive": 678,
+       "n_rows": 2953,
+       "pr_auc": 0.15600255493544601,
+       "precision": 0.22959701997968168,
+       "recall": 1.0
+      },
+      "rf": {
+       "f1": 0.48313384113166485,
+       "n_alerts": 1160,
+       "n_positive": 678,
+       "n_rows": 2953,
+       "pr_auc": 0.44003970292968153,
+       "precision": 0.38275862068965516,
+       "recall": 0.6548672566371682
+      },
+      "small_segment": {
+       "f1": 0.4483695652173913,
+       "n_alerts": 1530,
+       "n_positive": 678,
+       "n_rows": 2953,
+       "pr_auc": 0.3538134942419757,
+       "precision": 0.3235294117647059,
+       "recall": 0.7300884955752213
+      }
+     },
+     "models": {
+      "gbm": {
+       "estimate": 0.12499639428702836,
+       "high": 0.17223312581212505,
+       "low": 0.08231398730551015,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.12413792244710165,
+       "high": 0.17368754159942912,
+       "low": 0.08236399947806902,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.08622620868770581,
+       "high": 0.1329169965593283,
+       "low": 0.04700909258170068,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      }
+     },
+     "n_positive": 678,
+     "n_rows": 2953,
+     "n_test_months": 44,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "gbm is not clearly better than logistic"
+    }
+   }
+  },
+  "6": {
+   "horizon": 6,
+   "scenarios": {
+    "covid_removed": {
+     "best_baseline": "small_segment",
+     "decline_share": 0.2849854227405248,
+     "horizon": 6,
+     "lower_percentile": 0.8333333333333334,
+     "methods": {
+      "always_alert": {
+       "f1": 0.443562110039705,
+       "n_alerts": 2744,
+       "n_positive": 782,
+       "n_rows": 2744,
+       "pr_auc": 0.2849854227405248,
+       "precision": 0.2849854227405248,
+       "recall": 1.0
+      },
+      "gbm": {
+       "f1": 0.4873881204231082,
+       "n_alerts": 1676,
+       "n_positive": 782,
+       "n_rows": 2744,
+       "pr_auc": 0.45615501845456896,
+       "precision": 0.3573985680190931,
+       "recall": 0.7659846547314578
+      },
+      "logistic": {
+       "f1": 0.516369664318276,
+       "n_alerts": 1631,
+       "n_positive": 782,
+       "n_rows": 2744,
+       "pr_auc": 0.46835527554550455,
+       "precision": 0.38197424892703863,
+       "recall": 0.7966751918158568
+      },
+      "recent_drop": {
+       "f1": 0.443562110039705,
+       "n_alerts": 2744,
+       "n_positive": 782,
+       "n_rows": 2744,
+       "pr_auc": 0.2034937592019479,
+       "precision": 0.2849854227405248,
+       "recall": 1.0
+      },
+      "rf": {
+       "f1": 0.49002394253790904,
+       "n_alerts": 1724,
+       "n_positive": 782,
+       "n_rows": 2744,
+       "pr_auc": 0.4290638736739086,
+       "precision": 0.3561484918793503,
+       "recall": 0.7851662404092071
+      },
+      "small_segment": {
+       "f1": 0.49179014817781336,
+       "n_alerts": 1715,
+       "n_positive": 782,
+       "n_rows": 2744,
+       "pr_auc": 0.38600658159370826,
+       "precision": 0.3580174927113703,
+       "recall": 0.7851662404092071
+      }
+     },
+     "models": {
+      "gbm": {
+       "estimate": 0.0701484368608607,
+       "high": 0.1113569046523798,
+       "low": 0.03241742970868043,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.08234869395179628,
+       "high": 0.12941432138086986,
+       "low": 0.04013522109762059,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.043057292080200316,
+       "high": 0.08604745657480281,
+       "low": 0.009956719379401829,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 0.999
+      }
+     },
+     "n_positive": 782,
+     "n_rows": 2744,
+     "n_test_months": 41,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "best score"
+    },
+    "dip_2024_removed": {
+     "best_baseline": "small_segment",
+     "decline_share": 0.2679324894514768,
+     "horizon": 6,
+     "lower_percentile": 0.8333333333333334,
+     "methods": {
+      "always_alert": {
+       "f1": 0.4226289517470882,
+       "n_alerts": 2370,
+       "n_positive": 635,
+       "n_rows": 2370,
+       "pr_auc": 0.2679324894514768,
+       "precision": 0.2679324894514768,
+       "recall": 1.0
+      },
+      "gbm": {
+       "f1": 0.49079189686924496,
+       "n_alerts": 1537,
+       "n_positive": 635,
+       "n_rows": 2370,
+       "pr_auc": 0.4443061372085232,
+       "precision": 0.346779440468445,
+       "recall": 0.8393700787401575
+      },
+      "logistic": {
+       "f1": 0.5222166749875187,
+       "n_alerts": 1368,
+       "n_positive": 635,
+       "n_rows": 2370,
+       "pr_auc": 0.46132778801905217,
+       "precision": 0.3823099415204678,
+       "recall": 0.8236220472440945
+      },
+      "recent_drop": {
+       "f1": 0.4226289517470882,
+       "n_alerts": 2370,
+       "n_positive": 635,
+       "n_rows": 2370,
+       "pr_auc": 0.18710457632976465,
+       "precision": 0.2679324894514768,
+       "recall": 1.0
+      },
+      "rf": {
+       "f1": 0.4861717612809316,
+       "n_alerts": 1426,
+       "n_positive": 635,
+       "n_rows": 2370,
+       "pr_auc": 0.41308036563318623,
+       "precision": 0.35133239831697055,
+       "recall": 0.7889763779527559
+      },
+      "small_segment": {
+       "f1": 0.4814992791926958,
+       "n_alerts": 1446,
+       "n_positive": 635,
+       "n_rows": 2370,
+       "pr_auc": 0.37618692395642167,
+       "precision": 0.34647302904564314,
+       "recall": 0.7889763779527559
+      }
+     },
+     "models": {
+      "gbm": {
+       "estimate": 0.06811921325210152,
+       "high": 0.1170506932881672,
+       "low": 0.022450665951827212,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.0851408640626305,
+       "high": 0.1361760879010431,
+       "low": 0.036240313097051044,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.03689344167676456,
+       "high": 0.087007353803456,
+       "low": -0.00157750146885923,
+       "n_valid": 2000,
+       "promoted": false,
+       "share_positive": 0.9885
+      }
+     },
+     "n_positive": 635,
+     "n_rows": 2370,
+     "n_test_months": 36,
+     "promoted": [
+      "logistic",
+      "gbm"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "best score"
+    },
+    "fall_20": {
+     "best_baseline": "small_segment",
+     "decline_share": 0.37682215743440234,
+     "horizon": 6,
+     "lower_percentile": 0.8333333333333334,
+     "methods": {
+      "always_alert": {
+       "f1": 0.5473795659078877,
+       "n_alerts": 2744,
+       "n_positive": 1034,
+       "n_rows": 2744,
+       "pr_auc": 0.37682215743440234,
+       "precision": 0.37682215743440234,
+       "recall": 1.0
+      },
+      "gbm": {
+       "f1": 0.596078431372549,
+       "n_alerts": 2026,
+       "n_positive": 1034,
+       "n_rows": 2744,
+       "pr_auc": 0.526832810541174,
+       "precision": 0.4501480750246792,
+       "recall": 0.8820116054158608
+      },
+      "logistic": {
+       "f1": 0.6020942408376964,
+       "n_alerts": 2022,
+       "n_positive": 1034,
+       "n_rows": 2744,
+       "pr_auc": 0.5292023976711833,
+       "precision": 0.4549950544015826,
+       "recall": 0.8897485493230174
+      },
+      "recent_drop": {
+       "f1": 0.5473795659078877,
+       "n_alerts": 2744,
+       "n_positive": 1034,
+       "n_rows": 2744,
+       "pr_auc": 0.2720748623227289,
+       "precision": 0.37682215743440234,
+       "recall": 1.0
+      },
+      "rf": {
+       "f1": 0.5834092980856882,
+       "n_alerts": 2257,
+       "n_positive": 1034,
+       "n_rows": 2744,
+       "pr_auc": 0.49746606420865663,
+       "precision": 0.4253433761630483,
+       "recall": 0.9284332688588007
+      },
+      "small_segment": {
+       "f1": 0.5432482887367766,
+       "n_alerts": 2180,
+       "n_positive": 1034,
+       "n_rows": 2744,
+       "pr_auc": 0.44957446070226736,
+       "precision": 0.4004587155963303,
+       "recall": 0.844294003868472
+      }
+     },
+     "models": {
+      "gbm": {
+       "estimate": 0.07725834983890667,
+       "high": 0.11634888417194268,
+       "low": 0.04231677108576639,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.0796279369689159,
+       "high": 0.1221481658544173,
+       "low": 0.0430767560898792,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.04789160350638927,
+       "high": 0.08558875972488797,
+       "low": 0.016726263078838264,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      }
+     },
+     "n_positive": 1034,
+     "n_rows": 2744,
+     "n_test_months": 41,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "best score"
+    },
+    "fall_50": {
+     "best_baseline": "small_segment",
+     "decline_share": 0.15087463556851313,
+     "horizon": 6,
+     "lower_percentile": 0.8333333333333334,
+     "methods": {
+      "always_alert": {
+       "f1": 0.2621912602913236,
+       "n_alerts": 2744,
+       "n_positive": 414,
+       "n_rows": 2744,
+       "pr_auc": 0.15087463556851313,
+       "precision": 0.15087463556851313,
+       "recall": 1.0
+      },
+      "gbm": {
+       "f1": 0.44254658385093165,
+       "n_alerts": 874,
+       "n_positive": 414,
+       "n_rows": 2744,
+       "pr_auc": 0.3718752974230606,
+       "precision": 0.32608695652173914,
+       "recall": 0.6884057971014492
+      },
+      "logistic": {
+       "f1": 0.42812006319115326,
+       "n_alerts": 852,
+       "n_positive": 414,
+       "n_rows": 2744,
+       "pr_auc": 0.3901964120814816,
+       "precision": 0.318075117370892,
+       "recall": 0.6545893719806763
+      },
+      "recent_drop": {
+       "f1": 0.2621912602913236,
+       "n_alerts": 2744,
+       "n_positive": 414,
+       "n_rows": 2744,
+       "pr_auc": 0.11574945774908357,
+       "precision": 0.15087463556851313,
+       "recall": 1.0
+      },
+      "rf": {
+       "f1": 0.39477977161500816,
+       "n_alerts": 812,
+       "n_positive": 414,
+       "n_rows": 2744,
+       "pr_auc": 0.35913217329272445,
+       "precision": 0.29802955665024633,
+       "recall": 0.5845410628019324
+      },
+      "small_segment": {
+       "f1": 0.3887147335423197,
+       "n_alerts": 862,
+       "n_positive": 414,
+       "n_rows": 2744,
+       "pr_auc": 0.31355807369435446,
+       "precision": 0.2877030162412993,
+       "recall": 0.5990338164251208
+      }
+     },
+     "models": {
+      "gbm": {
+       "estimate": 0.058317223728706125,
+       "high": 0.11272589364465026,
+       "low": 0.007206898927601653,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 0.9955
+      },
+      "logistic": {
+       "estimate": 0.07663833838712714,
+       "high": 0.1352290159809803,
+       "low": 0.02021969423625732,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.04557409959837,
+       "high": 0.10140072319970418,
+       "low": -0.00026713339095200993,
+       "n_valid": 2000,
+       "promoted": false,
+       "share_positive": 0.991
+      }
+     },
+     "n_positive": 414,
+     "n_rows": 2744,
+     "n_test_months": 41,
+     "promoted": [
+      "logistic",
+      "gbm"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "best score"
+    },
+    "main": {
+     "best_baseline": "small_segment",
+     "decline_share": 0.2849854227405248,
+     "horizon": 6,
+     "lower_percentile": 0.8333333333333334,
+     "methods": {
+      "always_alert": {
+       "f1": 0.443562110039705,
+       "n_alerts": 2744,
+       "n_positive": 782,
+       "n_rows": 2744,
+       "pr_auc": 0.2849854227405248,
+       "precision": 0.2849854227405248,
+       "recall": 1.0
+      },
+      "gbm": {
+       "f1": 0.4873881204231082,
+       "n_alerts": 1676,
+       "n_positive": 782,
+       "n_rows": 2744,
+       "pr_auc": 0.45615501845456896,
+       "precision": 0.3573985680190931,
+       "recall": 0.7659846547314578
+      },
+      "logistic": {
+       "f1": 0.516369664318276,
+       "n_alerts": 1631,
+       "n_positive": 782,
+       "n_rows": 2744,
+       "pr_auc": 0.46835527554550455,
+       "precision": 0.38197424892703863,
+       "recall": 0.7966751918158568
+      },
+      "recent_drop": {
+       "f1": 0.443562110039705,
+       "n_alerts": 2744,
+       "n_positive": 782,
+       "n_rows": 2744,
+       "pr_auc": 0.2034937592019479,
+       "precision": 0.2849854227405248,
+       "recall": 1.0
+      },
+      "rf": {
+       "f1": 0.49002394253790904,
+       "n_alerts": 1724,
+       "n_positive": 782,
+       "n_rows": 2744,
+       "pr_auc": 0.4290638736739086,
+       "precision": 0.3561484918793503,
+       "recall": 0.7851662404092071
+      },
+      "small_segment": {
+       "f1": 0.49179014817781336,
+       "n_alerts": 1715,
+       "n_positive": 782,
+       "n_rows": 2744,
+       "pr_auc": 0.38600658159370826,
+       "precision": 0.3580174927113703,
+       "recall": 0.7851662404092071
+      }
+     },
+     "models": {
+      "gbm": {
+       "estimate": 0.0701484368608607,
+       "high": 0.1113569046523798,
+       "low": 0.03241742970868043,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.08234869395179628,
+       "high": 0.12941432138086986,
+       "low": 0.04013522109762059,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.043057292080200316,
+       "high": 0.08604745657480281,
+       "low": 0.009956719379401829,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 0.999
+      }
+     },
+     "n_positive": 782,
+     "n_rows": 2744,
+     "n_test_months": 41,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "best score"
+    },
+    "pediatrics_removed": {
+     "best_baseline": "small_segment",
+     "decline_share": 0.2849854227405248,
+     "horizon": 6,
+     "lower_percentile": 0.8333333333333334,
+     "methods": {
+      "always_alert": {
+       "f1": 0.443562110039705,
+       "n_alerts": 2744,
+       "n_positive": 782,
+       "n_rows": 2744,
+       "pr_auc": 0.2849854227405248,
+       "precision": 0.2849854227405248,
+       "recall": 1.0
+      },
+      "gbm": {
+       "f1": 0.4873881204231082,
+       "n_alerts": 1676,
+       "n_positive": 782,
+       "n_rows": 2744,
+       "pr_auc": 0.45615501845456896,
+       "precision": 0.3573985680190931,
+       "recall": 0.7659846547314578
+      },
+      "logistic": {
+       "f1": 0.516369664318276,
+       "n_alerts": 1631,
+       "n_positive": 782,
+       "n_rows": 2744,
+       "pr_auc": 0.46835527554550455,
+       "precision": 0.38197424892703863,
+       "recall": 0.7966751918158568
+      },
+      "recent_drop": {
+       "f1": 0.443562110039705,
+       "n_alerts": 2744,
+       "n_positive": 782,
+       "n_rows": 2744,
+       "pr_auc": 0.2034937592019479,
+       "precision": 0.2849854227405248,
+       "recall": 1.0
+      },
+      "rf": {
+       "f1": 0.49002394253790904,
+       "n_alerts": 1724,
+       "n_positive": 782,
+       "n_rows": 2744,
+       "pr_auc": 0.4290638736739086,
+       "precision": 0.3561484918793503,
+       "recall": 0.7851662404092071
+      },
+      "small_segment": {
+       "f1": 0.49179014817781336,
+       "n_alerts": 1715,
+       "n_positive": 782,
+       "n_rows": 2744,
+       "pr_auc": 0.38600658159370826,
+       "precision": 0.3580174927113703,
+       "recall": 0.7851662404092071
+      }
+     },
+     "models": {
+      "gbm": {
+       "estimate": 0.0701484368608607,
+       "high": 0.1113569046523798,
+       "low": 0.03241742970868043,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "logistic": {
+       "estimate": 0.08234869395179628,
+       "high": 0.12941432138086986,
+       "low": 0.04013522109762059,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 1.0
+      },
+      "rf": {
+       "estimate": 0.043057292080200316,
+       "high": 0.08604745657480281,
+       "low": 0.009956719379401829,
+       "n_valid": 2000,
+       "promoted": true,
+       "share_positive": 0.999
+      }
+     },
+     "n_positive": 782,
+     "n_rows": 2744,
+     "n_test_months": 41,
+     "promoted": [
+      "logistic",
+      "gbm",
+      "rf"
+     ],
+     "serving": "logistic",
+     "serving_is_baseline": false,
+     "serving_reason": "best score"
+    }
+   }
+  }
+ },
+ "counts": {
+  "1": {
+   "paired_rows": 8477,
+   "t2_test_months": 46,
+   "t3_decline_share": 0.22142711102024126,
+   "t3_declines": 1083,
+   "t3_scored_rows": 4891,
+   "t3_test_declines": 715,
+   "t3_test_months": 46,
+   "t3_test_rows": 3081
+  },
+  "3": {
+   "paired_rows": 8235,
+   "t2_test_months": 44,
+   "t3_decline_share": 0.22128910350619357,
+   "t3_declines": 1054,
+   "t3_scored_rows": 4763,
+   "t3_test_declines": 678,
+   "t3_test_months": 44,
+   "t3_test_rows": 2953
+  },
+  "6": {
+   "paired_rows": 7868,
+   "t2_test_months": 41,
+   "t3_decline_share": 0.2553798858146684,
+   "t3_declines": 1163,
+   "t3_scored_rows": 4554,
+   "t3_test_declines": 782,
+   "t3_test_months": 41,
+   "t3_test_rows": 2744
+  }
+ },
+ "demonstration": {
+  "national": [
+   {
+    "actual": 2.4521628276112035,
+    "cutoff": 202212,
+    "hi90": 3.1446206510899435,
+    "lo90": 2.6718511002532517,
+    "model": "last_month",
+    "month_id": 202301,
+    "point": 2.9115874666432804,
+    "step": 1
+   },
+   {
+    "actual": 2.6933420259147587,
+    "cutoff": 202212,
+    "hi90": 3.198755844201237,
+    "lo90": 2.6018562361394597,
+    "model": "last_month",
+    "month_id": 202302,
+    "point": 2.9115874666432804,
+    "step": 2
+   },
+   {
+    "actual": 2.9822905429701545,
+    "cutoff": 202212,
+    "hi90": 3.1984102703166184,
+    "lo90": 2.5858575241588118,
+    "model": "last_month",
+    "month_id": 202303,
+    "point": 2.9115874666432804,
+    "step": 3
+   },
+   {
+    "actual": 2.8107742317499063,
+    "cutoff": 202212,
+    "hi90": 3.2886148787496157,
+    "lo90": 2.501023675184758,
+    "model": "last_month",
+    "month_id": 202304,
+    "point": 2.9115874666432804,
+    "step": 4
+   },
+   {
+    "actual": 2.889486850680065,
+    "cutoff": 202212,
+    "hi90": 3.3006528229315397,
+    "lo90": 2.479597124168893,
+    "model": "last_month",
+    "month_id": 202305,
+    "point": 2.9115874666432804,
+    "step": 5
+   },
+   {
+    "actual": 2.842617631151974,
+    "cutoff": 202212,
+    "hi90": 3.342638985390906,
+    "lo90": 2.4906759939206453,
+    "model": "last_month",
+    "month_id": 202306,
+    "point": 2.9115874666432804,
+    "step": 6
+   },
+   {
+    "actual": 2.2780468877123154,
+    "cutoff": 202312,
+    "hi90": 2.614631825182291,
+    "lo90": 2.0468213267392215,
+    "model": "last_month",
+    "month_id": 202401,
+    "point": 2.36628722906596,
+    "step": 1
+   },
+   {
+    "actual": 2.237114278427928,
+    "cutoff": 202312,
+    "hi90": 2.6797585730200275,
+    "lo90": 2.013413056641364,
+    "model": "last_month",
+    "month_id": 202402,
+    "point": 2.36628722906596,
+    "step": 2
+   },
+   {
+    "actual": 2.3255452681290003,
+    "cutoff": 202312,
+    "hi90": 2.669121995855655,
+    "lo90": 1.9198910397212168,
+    "model": "last_month",
+    "month_id": 202403,
+    "point": 2.36628722906596,
+    "step": 3
+   },
+   {
+    "actual": 2.02536356349479,
+    "cutoff": 202312,
+    "hi90": 2.7643453534027893,
+    "lo90": 1.89058016784194,
+    "model": "last_month",
+    "month_id": 202404,
+    "point": 2.36628722906596,
+    "step": 4
+   },
+   {
+    "actual": 1.840156490149504,
+    "cutoff": 202312,
+    "hi90": 2.7561232311777504,
+    "lo90": 1.7586451981332416,
+    "model": "last_month",
+    "month_id": 202405,
+    "point": 2.36628722906596,
+    "step": 5
+   },
+   {
+    "actual": 1.882202694073646,
+    "cutoff": 202312,
+    "hi90": 2.753217786943134,
+    "lo90": 1.8439321559821975,
+    "model": "last_month",
+    "month_id": 202406,
+    "point": 2.36628722906596,
+    "step": 6
+   }
+  ],
+  "segment": [
+   {
+    "actual_share": 0.02336448598130841,
+    "actual_visits": 15.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202301,
+    "predicted_share": 0.030625759703609184,
+    "predicted_visits": 19.661737729717096,
+    "specialty_name": "ANESTHESIOLOGY",
+    "step": 1,
+    "visits": 642.0
+   },
+   {
+    "actual_share": 0.003811338732729871,
+    "actual_visits": 8.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202301,
+    "predicted_share": 0.004395844382355802,
+    "predicted_visits": 9.226877358564828,
+    "specialty_name": "FAMILY PRACTICE",
+    "step": 1,
+    "visits": 2099.0
+   },
+   {
+    "actual_share": 0.010404624277456647,
+    "actual_visits": 9.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202301,
+    "predicted_share": 0.008237471535457758,
+    "predicted_visits": 7.125412878170961,
+    "specialty_name": "INTERNAL MEDICINE",
+    "step": 1,
+    "visits": 865.0
+   },
+   {
+    "actual_share": 0.03784352004805527,
+    "actual_visits": 252.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202301,
+    "predicted_share": 0.04630385045003017,
+    "predicted_visits": 308.33734014675093,
+    "specialty_name": "NURSE PRACTITIONER",
+    "step": 1,
+    "visits": 6659.0
+   },
+   {
+    "actual_share": 0.021261146126811698,
+    "actual_visits": 732.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202301,
+    "predicted_share": 0.024143850636631183,
+    "predicted_visits": 831.248633568575,
+    "specialty_name": "ORTHOPEDIC SURGERY",
+    "step": 1,
+    "visits": 34429.0
+   },
+   {
+    "actual_share": 0.028941355674028942,
+    "actual_visits": 190.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202301,
+    "predicted_share": 0.03611973010696974,
+    "predicted_visits": 237.12602815225634,
+    "specialty_name": "OSTEOPATHIC MEDICINE",
+    "step": 1,
+    "visits": 6565.0
+   },
+   {
+    "actual_share": 0.0,
+    "actual_visits": 0.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202301,
+    "predicted_share": 0.001522291328148318,
+    "predicted_visits": 0.04110186586000459,
+    "specialty_name": "OTHER",
+    "step": 1,
+    "visits": 27.0
+   },
+   {
+    "actual_share": 0.14285714285714285,
+    "actual_visits": 1.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202301,
+    "predicted_share": 0.0067161224715605854,
+    "predicted_visits": 0.047012857300924096,
+    "specialty_name": "OTHER SURGERY",
+    "step": 1,
+    "visits": 7.0
+   },
+   {
+    "actual_share": 0.026119402985074626,
+    "actual_visits": 14.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202301,
+    "predicted_share": 0.01712827237779938,
+    "predicted_visits": 9.180753994500467,
+    "specialty_name": "PAIN MEDICINE",
+    "step": 1,
+    "visits": 536.0
+   },
+   {
+    "actual_share": 0.04964990451941439,
+    "actual_visits": 78.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202301,
+    "predicted_share": 0.06294058810406032,
+    "predicted_visits": 98.87966391147877,
+    "specialty_name": "PHYSICAL MEDICINE & REHAB",
+    "step": 1,
+    "visits": 1571.0
+   },
+   {
+    "actual_share": 0.02381277603241816,
+    "actual_visits": 523.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202301,
+    "predicted_share": 0.03110394091062061,
+    "predicted_visits": 683.1358542199605,
+    "specialty_name": "PHYSICIAN ASSISTANT",
+    "step": 1,
+    "visits": 21963.0
+   },
+   {
+    "actual_share": 0.013186813186813187,
+    "actual_visits": 18.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202301,
+    "predicted_share": 0.016349231969542397,
+    "predicted_visits": 22.31670163842537,
+    "specialty_name": "RHEUMATOLOGY",
+    "step": 1,
+    "visits": 1365.0
+   },
+   {
+    "actual_share": 0.0454731667349447,
+    "actual_visits": 111.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202301,
+    "predicted_share": 0.054514198805651504,
+    "predicted_visits": 133.06915928459532,
+    "specialty_name": "SPORTS MEDICINE",
+    "step": 1,
+    "visits": 2441.0
+   },
+   {
+    "actual_share": 0.02911208151382824,
+    "actual_visits": 20.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202302,
+    "predicted_share": 0.029869716300949128,
+    "predicted_visits": 20.52049509875205,
+    "specialty_name": "ANESTHESIOLOGY",
+    "step": 2,
+    "visits": 687.0
+   },
+   {
+    "actual_share": 0.010994263862332695,
+    "actual_visits": 23.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202302,
+    "predicted_share": 0.004515857885604703,
+    "predicted_visits": 9.447174696685039,
+    "specialty_name": "FAMILY PRACTICE",
+    "step": 2,
+    "visits": 2092.0
+   },
+   {
+    "actual_share": 0.012547051442910916,
+    "actual_visits": 10.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202302,
+    "predicted_share": 0.008195623441011508,
+    "predicted_visits": 6.531911882486171,
+    "specialty_name": "INTERNAL MEDICINE",
+    "step": 2,
+    "visits": 797.0
+   },
+   {
+    "actual_share": 0.04104416351994746,
+    "actual_visits": 250.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202302,
+    "predicted_share": 0.04582673730663627,
+    "predicted_visits": 279.1306569347215,
+    "specialty_name": "NURSE PRACTITIONER",
+    "step": 2,
+    "visits": 6091.0
+   },
+   {
+    "actual_share": 0.021908935035244808,
+    "actual_visits": 690.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202302,
+    "predicted_share": 0.02372816774768932,
+    "predicted_visits": 747.2949150457275,
+    "specialty_name": "ORTHOPEDIC SURGERY",
+    "step": 2,
+    "visits": 31494.0
+   },
+   {
+    "actual_share": 0.030792786662129975,
+    "actual_visits": 181.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202302,
+    "predicted_share": 0.03518112318063616,
+    "predicted_visits": 206.79464205577935,
+    "specialty_name": "OSTEOPATHIC MEDICINE",
+    "step": 2,
+    "visits": 5878.0
+   },
+   {
+    "actual_share": 0.0,
+    "actual_visits": 0.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202302,
+    "predicted_share": 0.0013462227035718956,
+    "predicted_visits": 0.044425349217872556,
+    "specialty_name": "OTHER",
+    "step": 2,
+    "visits": 33.0
+   },
+   {
+    "actual_share": 0.0,
+    "actual_visits": 0.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202302,
+    "predicted_share": 0.006520828947730324,
+    "predicted_visits": 0.026083315790921296,
+    "specialty_name": "OTHER SURGERY",
+    "step": 2,
+    "visits": 4.0
+   },
+   {
+    "actual_share": 0.02280701754385965,
+    "actual_visits": 13.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202302,
+    "predicted_share": 0.016616268632591618,
+    "predicted_visits": 9.471273120577223,
+    "specialty_name": "PAIN MEDICINE",
+    "step": 2,
+    "visits": 570.0
+   },
+   {
+    "actual_share": 0.07399577167019028,
+    "actual_visits": 105.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202302,
+    "predicted_share": 0.06344812655581766,
+    "predicted_visits": 90.03289158270526,
+    "specialty_name": "PHYSICAL MEDICINE & REHAB",
+    "step": 2,
+    "visits": 1419.0
+   },
+   {
+    "actual_share": 0.025880870450249602,
+    "actual_visits": 534.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202302,
+    "predicted_share": 0.029893280070080106,
+    "predicted_visits": 616.7880476859629,
+    "specialty_name": "PHYSICIAN ASSISTANT",
+    "step": 2,
+    "visits": 20633.0
+   },
+   {
+    "actual_share": 0.019952114924181964,
+    "actual_visits": 25.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202302,
+    "predicted_share": 0.01580775461672283,
+    "predicted_visits": 19.807116534753703,
+    "specialty_name": "RHEUMATOLOGY",
+    "step": 2,
+    "visits": 1253.0
+   },
+   {
+    "actual_share": 0.06359875904860393,
+    "actual_visits": 123.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202302,
+    "predicted_share": 0.05207508784394618,
+    "predicted_visits": 100.71321989019192,
+    "specialty_name": "SPORTS MEDICINE",
+    "step": 2,
+    "visits": 1934.0
+   },
+   {
+    "actual_share": 0.014285714285714285,
+    "actual_visits": 11.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202303,
+    "predicted_share": 0.02918151163053743,
+    "predicted_visits": 22.469763955513823,
+    "specialty_name": "ANESTHESIOLOGY",
+    "step": 3,
+    "visits": 770.0
+   },
+   {
+    "actual_share": 0.011996904024767802,
+    "actual_visits": 31.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202303,
+    "predicted_share": 0.004533138060597507,
+    "predicted_visits": 11.713628748583957,
+    "specialty_name": "FAMILY PRACTICE",
+    "step": 3,
+    "visits": 2584.0
+   },
+   {
+    "actual_share": 0.002904162633107454,
+    "actual_visits": 3.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202303,
+    "predicted_share": 0.008561653924001543,
+    "predicted_visits": 8.844188503493594,
+    "specialty_name": "INTERNAL MEDICINE",
+    "step": 3,
+    "visits": 1033.0
+   },
+   {
+    "actual_share": 0.037470103640712196,
+    "actual_visits": 282.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202303,
+    "predicted_share": 0.04576852163617513,
+    "predicted_visits": 344.45389383385407,
+    "specialty_name": "NURSE PRACTITIONER",
+    "step": 3,
+    "visits": 7526.0
+   },
+   {
+    "actual_share": 0.028976572133168926,
+    "actual_visits": 1081.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202303,
+    "predicted_share": 0.023639506376683328,
+    "predicted_visits": 881.8954248885482,
+    "specialty_name": "ORTHOPEDIC SURGERY",
+    "step": 3,
+    "visits": 37306.0
+   },
+   {
+    "actual_share": 0.03352891869237217,
+    "actual_visits": 240.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202303,
+    "predicted_share": 0.03624382107353055,
+    "predicted_visits": 259.4332712443317,
+    "specialty_name": "OSTEOPATHIC MEDICINE",
+    "step": 3,
+    "visits": 7158.0
+   },
+   {
+    "actual_share": 0.0,
+    "actual_visits": 0.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202303,
+    "predicted_share": 0.002024571204398836,
+    "predicted_visits": 0.06681084974516159,
+    "specialty_name": "OTHER",
+    "step": 3,
+    "visits": 33.0
+   },
+   {
+    "actual_share": 0.0,
+    "actual_visits": 0.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202303,
+    "predicted_share": 0.007431489363011874,
+    "predicted_visits": 0.11147234044517812,
+    "specialty_name": "OTHER SURGERY",
+    "step": 3,
+    "visits": 15.0
+   },
+   {
+    "actual_share": 0.027607361963190184,
+    "actual_visits": 18.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202303,
+    "predicted_share": 0.01703132732591845,
+    "predicted_visits": 11.10442541649883,
+    "specialty_name": "PAIN MEDICINE",
+    "step": 3,
+    "visits": 652.0
+   },
+   {
+    "actual_share": 0.0675990675990676,
+    "actual_visits": 116.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202303,
+    "predicted_share": 0.06212645791990783,
+    "predicted_visits": 106.60900179056185,
+    "specialty_name": "PHYSICAL MEDICINE & REHAB",
+    "step": 3,
+    "visits": 1716.0
+   },
+   {
+    "actual_share": 0.02780626331150903,
+    "actual_visits": 705.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202303,
+    "predicted_share": 0.029892436454073915,
+    "predicted_visits": 757.8928338565901,
+    "specialty_name": "PHYSICIAN ASSISTANT",
+    "step": 3,
+    "visits": 25354.0
+   },
+   {
+    "actual_share": 0.013852242744063324,
+    "actual_visits": 21.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202303,
+    "predicted_share": 0.015330007091593158,
+    "predicted_visits": 23.240290750855227,
+    "specialty_name": "RHEUMATOLOGY",
+    "step": 3,
+    "visits": 1516.0
+   },
+   {
+    "actual_share": 0.05348934391976599,
+    "actual_visits": 128.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202303,
+    "predicted_share": 0.05099211628245214,
+    "predicted_visits": 122.02413426390798,
+    "specialty_name": "SPORTS MEDICINE",
+    "step": 3,
+    "visits": 2393.0
+   },
+   {
+    "actual_share": 0.01925925925925926,
+    "actual_visits": 13.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202304,
+    "predicted_share": 0.030697391410765548,
+    "predicted_visits": 20.720739202266746,
+    "specialty_name": "ANESTHESIOLOGY",
+    "step": 4,
+    "visits": 675.0
+   },
+   {
+    "actual_share": 0.006748207507380852,
+    "actual_visits": 16.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202304,
+    "predicted_share": 0.0046434506932945315,
+    "predicted_visits": 11.009621593801334,
+    "specialty_name": "FAMILY PRACTICE",
+    "step": 4,
+    "visits": 2371.0
+   },
+   {
+    "actual_share": 0.011350737797956867,
+    "actual_visits": 10.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202304,
+    "predicted_share": 0.008900669720752982,
+    "predicted_visits": 7.841490023983377,
+    "specialty_name": "INTERNAL MEDICINE",
+    "step": 4,
+    "visits": 881.0
+   },
+   {
+    "actual_share": 0.0312455003599712,
+    "actual_visits": 217.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202304,
+    "predicted_share": 0.04815077160374759,
+    "predicted_visits": 334.407108788027,
+    "specialty_name": "NURSE PRACTITIONER",
+    "step": 4,
+    "visits": 6945.0
+   },
+   {
+    "actual_share": 0.028096444533006918,
+    "actual_visits": 987.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202304,
+    "predicted_share": 0.02463318569118557,
+    "predicted_visits": 865.3391801456579,
+    "specialty_name": "ORTHOPEDIC SURGERY",
+    "step": 4,
+    "visits": 35129.0
+   },
+   {
+    "actual_share": 0.029864391284473563,
+    "actual_visits": 196.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202304,
+    "predicted_share": 0.03767197913815776,
+    "predicted_visits": 247.24119908372936,
+    "specialty_name": "OSTEOPATHIC MEDICINE",
+    "step": 4,
+    "visits": 6563.0
+   },
+   {
+    "actual_share": 0.0,
+    "actual_visits": 0.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202304,
+    "predicted_share": 0.0019588602504808455,
+    "predicted_visits": 0.05093036651250198,
+    "specialty_name": "OTHER",
+    "step": 4,
+    "visits": 26.0
+   },
+   {
+    "actual_share": 0.07142857142857142,
+    "actual_visits": 1.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202304,
+    "predicted_share": 0.007937057826351434,
+    "predicted_visits": 0.11111880956892008,
+    "specialty_name": "OTHER SURGERY",
+    "step": 4,
+    "visits": 14.0
+   },
+   {
+    "actual_share": 0.01967799642218247,
+    "actual_visits": 11.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202304,
+    "predicted_share": 0.017755775047383224,
+    "predicted_visits": 9.925478251487222,
+    "specialty_name": "PAIN MEDICINE",
+    "step": 4,
+    "visits": 559.0
+   },
+   {
+    "actual_share": 0.06978193146417445,
+    "actual_visits": 112.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202304,
+    "predicted_share": 0.06516403375119471,
+    "predicted_visits": 104.58827417066752,
+    "specialty_name": "PHYSICAL MEDICINE & REHAB",
+    "step": 4,
+    "visits": 1605.0
+   },
+   {
+    "actual_share": 0.026810451387408892,
+    "actual_visits": 629.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202304,
+    "predicted_share": 0.03095429923841009,
+    "predicted_visits": 726.2188144323392,
+    "specialty_name": "PHYSICIAN ASSISTANT",
+    "step": 4,
+    "visits": 23461.0
+   },
+   {
+    "actual_share": 0.012927756653992395,
+    "actual_visits": 17.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202304,
+    "predicted_share": 0.015972975201375875,
+    "predicted_visits": 21.004462389809277,
+    "specialty_name": "RHEUMATOLOGY",
+    "step": 4,
+    "visits": 1315.0
+   },
+   {
+    "actual_share": 0.046954314720812185,
+    "actual_visits": 111.0,
+    "cutoff": 202212,
+    "model": "logistic",
+    "month_id": 202304,
+    "predicted_share": 0.05333728971359806,
+    "predicted_visits": 126.0893528829458,
+    "specialty_name": "SPORTS MEDICINE",
+    "step": 4,
+    "visits": 2364.0
+   },
+   {
+    "actual_share": 0.02617801047120419,
+    "actual_visits": 20.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202305,
+    "predicted_share": 0.029989267780952733,
+    "predicted_visits": 22.91180058464789,
+    "specialty_name": "ANESTHESIOLOGY",
+    "step": 5,
+    "visits": 764.0
+   },
+   {
+    "actual_share": 0.012955182072829132,
+    "actual_visits": 37.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202305,
+    "predicted_share": 0.004344998307028459,
+    "predicted_visits": 12.409315164873279,
+    "specialty_name": "FAMILY PRACTICE",
+    "step": 5,
+    "visits": 2856.0
+   },
+   {
+    "actual_share": 0.007497656982193065,
+    "actual_visits": 8.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202305,
+    "predicted_share": 0.011999855266594367,
+    "predicted_visits": 12.80384556945619,
+    "specialty_name": "INTERNAL MEDICINE",
+    "step": 5,
+    "visits": 1067.0
+   },
+   {
+    "actual_share": 0.028540801286345972,
+    "actual_visits": 213.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202305,
+    "predicted_share": 0.042890518183353335,
+    "predicted_visits": 320.09193720236595,
+    "specialty_name": "NURSE PRACTITIONER",
+    "step": 5,
+    "visits": 7463.0
+   },
+   {
+    "actual_share": 0.029168867335670045,
+    "actual_visits": 1215.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202305,
+    "predicted_share": 0.02230713254976318,
+    "predicted_visits": 929.1812992278354,
+    "specialty_name": "ORTHOPEDIC SURGERY",
+    "step": 5,
+    "visits": 41654.0
+   },
+   {
+    "actual_share": 0.04217097719454708,
+    "actual_visits": 331.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202305,
+    "predicted_share": 0.034252599677780424,
+    "predicted_visits": 268.84865487089854,
+    "specialty_name": "OSTEOPATHIC MEDICINE",
+    "step": 5,
+    "visits": 7849.0
+   },
+   {
+    "actual_share": 0.0,
+    "actual_visits": 0.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202305,
+    "predicted_share": 0.0023332365634703713,
+    "predicted_visits": 0.10032917222922597,
+    "specialty_name": "OTHER",
+    "step": 5,
+    "visits": 43.0
+   },
+   {
+    "actual_share": 0.0,
+    "actual_visits": 0.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202305,
+    "predicted_share": 0.0075290392287377,
+    "predicted_visits": 0.0677613530586393,
+    "specialty_name": "OTHER SURGERY",
+    "step": 5,
+    "visits": 9.0
+   },
+   {
+    "actual_share": 0.028985507246376812,
+    "actual_visits": 18.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202305,
+    "predicted_share": 0.016553378966508846,
+    "predicted_visits": 10.279648338201993,
+    "specialty_name": "PAIN MEDICINE",
+    "step": 5,
+    "visits": 621.0
+   },
+   {
+    "actual_share": 0.06803887935963408,
+    "actual_visits": 119.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202305,
+    "predicted_share": 0.05738182500972737,
+    "predicted_visits": 100.36081194201317,
+    "specialty_name": "PHYSICAL MEDICINE & REHAB",
+    "step": 5,
+    "visits": 1749.0
+   },
+   {
+    "actual_share": 0.023725800842381854,
+    "actual_visits": 614.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202305,
+    "predicted_share": 0.02796263710278205,
+    "predicted_visits": 723.6450855828966,
+    "specialty_name": "PHYSICIAN ASSISTANT",
+    "step": 5,
+    "visits": 25879.0
+   },
+   {
+    "actual_share": 0.014905149051490514,
+    "actual_visits": 22.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202305,
+    "predicted_share": 0.013770621410288326,
+    "predicted_visits": 20.32543720158557,
+    "specialty_name": "RHEUMATOLOGY",
+    "step": 5,
+    "visits": 1476.0
+   },
+   {
+    "actual_share": 0.05273069679849341,
+    "actual_visits": 140.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202305,
+    "predicted_share": 0.04817404571656447,
+    "predicted_visits": 127.90209137747867,
+    "specialty_name": "SPORTS MEDICINE",
+    "step": 5,
+    "visits": 2655.0
+   },
+   {
+    "actual_share": 0.0327653997378768,
+    "actual_visits": 25.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202306,
+    "predicted_share": 0.03318537122634329,
+    "predicted_visits": 25.32043824569993,
+    "specialty_name": "ANESTHESIOLOGY",
+    "step": 6,
+    "visits": 763.0
+   },
+   {
+    "actual_share": 0.015180265654648957,
+    "actual_visits": 40.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202306,
+    "predicted_share": 0.004037546605200003,
+    "predicted_visits": 10.63893530470201,
+    "specialty_name": "FAMILY PRACTICE",
+    "step": 6,
+    "visits": 2635.0
+   },
+   {
+    "actual_share": 0.006896551724137931,
+    "actual_visits": 7.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202306,
+    "predicted_share": 0.01083938952154536,
+    "predicted_visits": 11.00198036436854,
+    "specialty_name": "INTERNAL MEDICINE",
+    "step": 6,
+    "visits": 1015.0
+   },
+   {
+    "actual_share": 0.02637826431020839,
+    "actual_visits": 200.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202306,
+    "predicted_share": 0.043288992697204196,
+    "predicted_visits": 328.2171426302022,
+    "specialty_name": "NURSE PRACTITIONER",
+    "step": 6,
+    "visits": 7582.0
+   },
+   {
+    "actual_share": 0.029654578606158832,
+    "actual_visits": 1171.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202306,
+    "predicted_share": 0.02326820494533464,
+    "predicted_visits": 918.8148768813743,
+    "specialty_name": "ORTHOPEDIC SURGERY",
+    "step": 6,
+    "visits": 39488.0
+   },
+   {
+    "actual_share": 0.035916061339790153,
+    "actual_visits": 267.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202306,
+    "predicted_share": 0.033196658064014894,
+    "predicted_visits": 246.78395604788673,
+    "specialty_name": "OSTEOPATHIC MEDICINE",
+    "step": 6,
+    "visits": 7434.0
+   },
+   {
+    "actual_share": 0.0,
+    "actual_visits": 0.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202306,
+    "predicted_share": 0.0031379202825628475,
+    "predicted_visits": 0.15062017356301668,
+    "specialty_name": "OTHER",
+    "step": 6,
+    "visits": 48.0
+   },
+   {
+    "actual_share": 0.0,
+    "actual_visits": 0.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202306,
+    "predicted_share": 0.007903701242095554,
+    "predicted_visits": 0.06322960993676444,
+    "specialty_name": "OTHER SURGERY",
+    "step": 6,
+    "visits": 8.0
+   },
+   {
+    "actual_share": 0.024232633279483037,
+    "actual_visits": 15.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202306,
+    "predicted_share": 0.01982857926603159,
+    "predicted_visits": 12.273890565673556,
+    "specialty_name": "PAIN MEDICINE",
+    "step": 6,
+    "visits": 619.0
+   },
+   {
+    "actual_share": 0.05420991926182238,
+    "actual_visits": 94.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202306,
+    "predicted_share": 0.05869909131409499,
+    "predicted_visits": 101.78422433864071,
+    "specialty_name": "PHYSICAL MEDICINE & REHAB",
+    "step": 6,
+    "visits": 1734.0
+   },
+   {
+    "actual_share": 0.024465531039213444,
+    "actual_visits": 642.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202306,
+    "predicted_share": 0.028903747247806005,
+    "predicted_visits": 758.4632315296774,
+    "specialty_name": "PHYSICIAN ASSISTANT",
+    "step": 6,
+    "visits": 26241.0
+   },
+   {
+    "actual_share": 0.012534818941504178,
+    "actual_visits": 18.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202306,
+    "predicted_share": 0.011028635064908763,
+    "predicted_visits": 15.837119953208983,
+    "specialty_name": "RHEUMATOLOGY",
+    "step": 6,
+    "visits": 1436.0
+   },
+   {
+    "actual_share": 0.05300632911392405,
+    "actual_visits": 134.0,
+    "cutoff": 202212,
+    "model": "gbm",
+    "month_id": 202306,
+    "predicted_share": 0.04984957684775215,
+    "predicted_visits": 126.01973027111744,
+    "specialty_name": "SPORTS MEDICINE",
+    "step": 6,
+    "visits": 2528.0
+   },
+   {
+    "actual_share": 0.013445378151260505,
+    "actual_visits": 8.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202401,
+    "predicted_share": 0.027168957086610053,
+    "predicted_visits": 16.16552946653298,
+    "specialty_name": "ANESTHESIOLOGY",
+    "step": 1,
+    "visits": 595.0
+   },
+   {
+    "actual_share": 0.02018348623853211,
+    "actual_visits": 44.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202401,
+    "predicted_share": 0.011692000058834128,
+    "predicted_visits": 25.4885601282584,
+    "specialty_name": "FAMILY PRACTICE",
+    "step": 1,
+    "visits": 2180.0
+   },
+   {
+    "actual_share": 0.0,
+    "actual_visits": 0.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202401,
+    "predicted_share": 0.005333768062750699,
+    "predicted_visits": 0.14934550575701958,
+    "specialty_name": "GENERAL SURGERY",
+    "step": 1,
+    "visits": 28.0
+   },
+   {
+    "actual_share": 0.0011261261261261261,
+    "actual_visits": 1.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202401,
+    "predicted_share": 0.005892110499563137,
+    "predicted_visits": 5.232194123612066,
+    "specialty_name": "INTERNAL MEDICINE",
+    "step": 1,
+    "visits": 888.0
+   },
+   {
+    "actual_share": 0.02555539422099608,
+    "actual_visits": 176.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202401,
+    "predicted_share": 0.030993617889004493,
+    "predicted_visits": 213.45304640157394,
+    "specialty_name": "NURSE PRACTITIONER",
+    "step": 1,
+    "visits": 6887.0
+   },
+   {
+    "actual_share": 0.020370370370370372,
+    "actual_visits": 671.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202401,
+    "predicted_share": 0.02253358733314676,
+    "predicted_visits": 742.2563667538543,
+    "specialty_name": "ORTHOPEDIC SURGERY",
+    "step": 1,
+    "visits": 32940.0
+   },
+   {
+    "actual_share": 0.026442307692307692,
+    "actual_visits": 154.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202401,
+    "predicted_share": 0.027336997699585787,
+    "predicted_visits": 159.21067460238763,
+    "specialty_name": "OSTEOPATHIC MEDICINE",
+    "step": 1,
+    "visits": 5824.0
+   },
+   {
+    "actual_share": 0.0,
+    "actual_visits": 0.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202401,
+    "predicted_share": 0.00381082581867486,
+    "predicted_visits": 0.1524330327469944,
+    "specialty_name": "OTHER",
+    "step": 1,
+    "visits": 40.0
+   },
+   {
+    "actual_share": 0.025954198473282442,
+    "actual_visits": 17.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202401,
+    "predicted_share": 0.021930468302916672,
+    "predicted_visits": 14.364456738410421,
+    "specialty_name": "PAIN MEDICINE",
+    "step": 1,
+    "visits": 655.0
+   },
+   {
+    "actual_share": 0.0653950953678474,
+    "actual_visits": 96.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202401,
+    "predicted_share": 0.05344456151424032,
+    "predicted_visits": 78.45661630290479,
+    "specialty_name": "PHYSICAL MEDICINE & REHAB",
+    "step": 1,
+    "visits": 1468.0
+   },
+   {
+    "actual_share": 0.021766015335147167,
+    "actual_visits": 528.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202401,
+    "predicted_share": 0.025070315030090256,
+    "predicted_visits": 608.1557019999294,
+    "specialty_name": "PHYSICIAN ASSISTANT",
+    "step": 1,
+    "visits": 24258.0
+   },
+   {
+    "actual_share": 0.014545454545454545,
+    "actual_visits": 16.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202401,
+    "predicted_share": 0.016182084413777956,
+    "predicted_visits": 17.800292855155753,
+    "specialty_name": "RHEUMATOLOGY",
+    "step": 1,
+    "visits": 1100.0
+   },
+   {
+    "actual_share": 0.042902784116841626,
+    "actual_visits": 94.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202401,
+    "predicted_share": 0.04550472190512236,
+    "predicted_visits": 99.70084569412309,
+    "specialty_name": "SPORTS MEDICINE",
+    "step": 1,
+    "visits": 2191.0
+   },
+   {
+    "actual_share": 0.027196652719665274,
+    "actual_visits": 13.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202402,
+    "predicted_share": 0.028295683157240067,
+    "predicted_visits": 13.525336549160752,
+    "specialty_name": "ANESTHESIOLOGY",
+    "step": 2,
+    "visits": 478.0
+   },
+   {
+    "actual_share": 0.01639344262295082,
+    "actual_visits": 33.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202402,
+    "predicted_share": 0.01202530896842851,
+    "predicted_visits": 24.20694695344659,
+    "specialty_name": "FAMILY PRACTICE",
+    "step": 2,
+    "visits": 2013.0
+   },
+   {
+    "actual_share": 0.0,
+    "actual_visits": 0.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202402,
+    "predicted_share": 0.00552601413084258,
+    "predicted_visits": 0.1381503532710645,
+    "specialty_name": "GENERAL SURGERY",
+    "step": 2,
+    "visits": 25.0
+   },
+   {
+    "actual_share": 0.0,
+    "actual_visits": 0.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202402,
+    "predicted_share": 0.006197936258143516,
+    "predicted_visits": 4.691837747414642,
+    "specialty_name": "INTERNAL MEDICINE",
+    "step": 2,
+    "visits": 757.0
+   },
+   {
+    "actual_share": 0.02828125,
+    "actual_visits": 181.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202402,
+    "predicted_share": 0.03191052217405266,
+    "predicted_visits": 204.227341913937,
+    "specialty_name": "NURSE PRACTITIONER",
+    "step": 2,
+    "visits": 6400.0
+   },
+   {
+    "actual_share": 0.020117833021985918,
+    "actual_visits": 560.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202402,
+    "predicted_share": 0.023153957802340263,
+    "predicted_visits": 644.5135693859436,
+    "specialty_name": "ORTHOPEDIC SURGERY",
+    "step": 2,
+    "visits": 27836.0
+   },
+   {
+    "actual_share": 0.02356518434055492,
+    "actual_visits": 124.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202402,
+    "predicted_share": 0.028269073449152155,
+    "predicted_visits": 148.75186448943865,
+    "specialty_name": "OSTEOPATHIC MEDICINE",
+    "step": 2,
+    "visits": 5262.0
+   },
+   {
+    "actual_share": 0.0,
+    "actual_visits": 0.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202402,
+    "predicted_share": 0.003912048719720294,
+    "predicted_visits": 0.1447458026296509,
+    "specialty_name": "OTHER",
+    "step": 2,
+    "visits": 37.0
+   },
+   {
+    "actual_share": 0.009940357852882704,
+    "actual_visits": 5.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202402,
+    "predicted_share": 0.022385581397299407,
+    "predicted_visits": 11.259947442841602,
+    "specialty_name": "PAIN MEDICINE",
+    "step": 2,
+    "visits": 503.0
+   },
+   {
+    "actual_share": 0.05668358714043993,
+    "actual_visits": 67.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202402,
+    "predicted_share": 0.054772515833200384,
+    "predicted_visits": 64.74111371484285,
+    "specialty_name": "PHYSICAL MEDICINE & REHAB",
+    "step": 2,
+    "visits": 1182.0
+   },
+   {
+    "actual_share": 0.021660810390072498,
+    "actual_visits": 487.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202402,
+    "predicted_share": 0.02545583811014937,
+    "predicted_visits": 572.3236082304883,
+    "specialty_name": "PHYSICIAN ASSISTANT",
+    "step": 2,
+    "visits": 22483.0
+   },
+   {
+    "actual_share": 0.014367816091954023,
+    "actual_visits": 15.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202402,
+    "predicted_share": 0.01662581709086934,
+    "predicted_visits": 17.35735304286759,
+    "specialty_name": "RHEUMATOLOGY",
+    "step": 2,
+    "visits": 1044.0
+   },
+   {
+    "actual_share": 0.043596730245231606,
+    "actual_visits": 80.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202402,
+    "predicted_share": 0.045816702328144714,
+    "predicted_visits": 84.07364877214555,
+    "specialty_name": "SPORTS MEDICINE",
+    "step": 2,
+    "visits": 1835.0
+   },
+   {
+    "actual_share": 0.016706443914081145,
+    "actual_visits": 7.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202403,
+    "predicted_share": 0.022618913346213743,
+    "predicted_visits": 9.477324692063558,
+    "specialty_name": "ANESTHESIOLOGY",
+    "step": 3,
+    "visits": 419.0
+   },
+   {
+    "actual_share": 0.01752577319587629,
+    "actual_visits": 34.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202403,
+    "predicted_share": 0.014029089629524035,
+    "predicted_visits": 27.21643388127663,
+    "specialty_name": "FAMILY PRACTICE",
+    "step": 3,
+    "visits": 1940.0
+   },
+   {
+    "actual_share": 0.1111111111111111,
+    "actual_visits": 1.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202403,
+    "predicted_share": 0.0038226156730360675,
+    "predicted_visits": 0.034403541057324606,
+    "specialty_name": "GENERAL SURGERY",
+    "step": 3,
+    "visits": 9.0
+   },
+   {
+    "actual_share": 0.0030911901081916537,
+    "actual_visits": 2.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202403,
+    "predicted_share": 0.004566008856040181,
+    "predicted_visits": 2.9542077298579974,
+    "specialty_name": "INTERNAL MEDICINE",
+    "step": 3,
+    "visits": 647.0
+   },
+   {
+    "actual_share": 0.026513256628314157,
+    "actual_visits": 159.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202403,
+    "predicted_share": 0.032302449974289646,
+    "predicted_visits": 193.717792495815,
+    "specialty_name": "NURSE PRACTITIONER",
+    "step": 3,
+    "visits": 5997.0
+   },
+   {
+    "actual_share": 0.022092837773169564,
+    "actual_visits": 554.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202403,
+    "predicted_share": 0.023699016852419,
+    "predicted_visits": 594.2765465912588,
+    "specialty_name": "ORTHOPEDIC SURGERY",
+    "step": 3,
+    "visits": 25076.0
+   },
+   {
+    "actual_share": 0.02151983860121049,
+    "actual_visits": 96.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202403,
+    "predicted_share": 0.028430798444936962,
+    "predicted_visits": 126.82979186286379,
+    "specialty_name": "OSTEOPATHIC MEDICINE",
+    "step": 3,
+    "visits": 4461.0
+   },
+   {
+    "actual_share": 0.0,
+    "actual_visits": 0.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202403,
+    "predicted_share": 0.0028790282773278318,
+    "predicted_visits": 0.14107238558906376,
+    "specialty_name": "OTHER",
+    "step": 3,
+    "visits": 49.0
+   },
+   {
+    "actual_share": 0.02745995423340961,
+    "actual_visits": 12.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202403,
+    "predicted_share": 0.020828634449676864,
+    "predicted_visits": 9.10211325450879,
+    "specialty_name": "PAIN MEDICINE",
+    "step": 3,
+    "visits": 437.0
+   },
+   {
+    "actual_share": 0.0797979797979798,
+    "actual_visits": 79.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202403,
+    "predicted_share": 0.07316105249067376,
+    "predicted_visits": 72.42944196576701,
+    "specialty_name": "PHYSICAL MEDICINE & REHAB",
+    "step": 3,
+    "visits": 990.0
+   },
+   {
+    "actual_share": 0.021995101733232856,
+    "actual_visits": 467.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202403,
+    "predicted_share": 0.02582594464556994,
+    "predicted_visits": 548.336456714741,
+    "specialty_name": "PHYSICIAN ASSISTANT",
+    "step": 3,
+    "visits": 21232.0
+   },
+   {
+    "actual_share": 0.012135922330097087,
+    "actual_visits": 10.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202403,
+    "predicted_share": 0.014108500010126692,
+    "predicted_visits": 11.625404008344395,
+    "specialty_name": "RHEUMATOLOGY",
+    "step": 3,
+    "visits": 824.0
+   },
+   {
+    "actual_share": 0.04229607250755287,
+    "actual_visits": 70.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202403,
+    "predicted_share": 0.05176945467114426,
+    "predicted_visits": 85.67844748074374,
+    "specialty_name": "SPORTS MEDICINE",
+    "step": 3,
+    "visits": 1655.0
+   },
+   {
+    "actual_share": 0.010230179028132993,
+    "actual_visits": 4.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202404,
+    "predicted_share": 0.029465118124632546,
+    "predicted_visits": 11.520861186731326,
+    "specialty_name": "ANESTHESIOLOGY",
+    "step": 4,
+    "visits": 391.0
+   },
+   {
+    "actual_share": 0.012109920819748486,
+    "actual_visits": 26.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202404,
+    "predicted_share": 0.013871912989116041,
+    "predicted_visits": 29.78299718763214,
+    "specialty_name": "FAMILY PRACTICE",
+    "step": 4,
+    "visits": 2147.0
+   },
+   {
+    "actual_share": 0.0,
+    "actual_visits": 0.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202404,
+    "predicted_share": 0.007040340881080284,
+    "predicted_visits": 0.14080681762160568,
+    "specialty_name": "GENERAL SURGERY",
+    "step": 4,
+    "visits": 20.0
+   },
+   {
+    "actual_share": 0.0,
+    "actual_visits": 0.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202404,
+    "predicted_share": 0.007402604698302026,
+    "predicted_visits": 4.774680030404807,
+    "specialty_name": "INTERNAL MEDICINE",
+    "step": 4,
+    "visits": 645.0
+   },
+   {
+    "actual_share": 0.020982142857142855,
+    "actual_visits": 141.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202404,
+    "predicted_share": 0.03407380628914,
+    "predicted_visits": 228.9759782630208,
+    "specialty_name": "NURSE PRACTITIONER",
+    "step": 4,
+    "visits": 6720.0
+   },
+   {
+    "actual_share": 0.018749769771982172,
+    "actual_visits": 509.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202404,
+    "predicted_share": 0.024990744673158014,
+    "predicted_visits": 678.4237456422206,
+    "specialty_name": "ORTHOPEDIC SURGERY",
+    "step": 4,
+    "visits": 27147.0
+   },
+   {
+    "actual_share": 0.019851116625310174,
+    "actual_visits": 96.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202404,
+    "predicted_share": 0.030303930724244057,
+    "predicted_visits": 146.54980898244426,
+    "specialty_name": "OSTEOPATHIC MEDICINE",
+    "step": 4,
+    "visits": 4836.0
+   },
+   {
+    "actual_share": 0.0,
+    "actual_visits": 0.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202404,
+    "predicted_share": 0.005276936145748914,
+    "predicted_visits": 0.1530311482267185,
+    "specialty_name": "OTHER",
+    "step": 4,
+    "visits": 29.0
+   },
+   {
+    "actual_share": 0.023529411764705882,
+    "actual_visits": 10.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202404,
+    "predicted_share": 0.025576808968827046,
+    "predicted_visits": 10.870143811751495,
+    "specialty_name": "PAIN MEDICINE",
+    "step": 4,
+    "visits": 425.0
+   },
+   {
+    "actual_share": 0.07969151670951156,
+    "actual_visits": 93.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202404,
+    "predicted_share": 0.062498740073995515,
+    "predicted_visits": 72.93602966635277,
+    "specialty_name": "PHYSICAL MEDICINE & REHAB",
+    "step": 4,
+    "visits": 1167.0
+   },
+   {
+    "actual_share": 0.020182771016501365,
+    "actual_visits": 466.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202404,
+    "predicted_share": 0.027189790856314417,
+    "predicted_visits": 627.7850810814435,
+    "specialty_name": "PHYSICIAN ASSISTANT",
+    "step": 4,
+    "visits": 23089.0
+   },
+   {
+    "actual_share": 0.005889281507656066,
+    "actual_visits": 5.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202404,
+    "predicted_share": 0.01839176945784584,
+    "predicted_visits": 15.614612269711117,
+    "specialty_name": "RHEUMATOLOGY",
+    "step": 4,
+    "visits": 849.0
+   },
+   {
+    "actual_share": 0.03500846979107849,
+    "actual_visits": 62.0,
+    "cutoff": 202312,
+    "model": "logistic",
+    "month_id": 202404,
+    "predicted_share": 0.049494889209792704,
+    "predicted_visits": 87.65544879054288,
+    "specialty_name": "SPORTS MEDICINE",
+    "step": 4,
+    "visits": 1771.0
+   },
+   {
+    "actual_share": 0.022988505747126436,
+    "actual_visits": 10.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202405,
+    "predicted_share": 0.022535776239338407,
+    "predicted_visits": 9.803062664112208,
+    "specialty_name": "ANESTHESIOLOGY",
+    "step": 5,
+    "visits": 435.0
+   },
+   {
+    "actual_share": 0.013686131386861315,
+    "actual_visits": 30.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202405,
+    "predicted_share": 0.013872242855396306,
+    "predicted_visits": 30.4079563390287,
+    "specialty_name": "FAMILY PRACTICE",
+    "step": 5,
+    "visits": 2192.0
+   },
+   {
+    "actual_share": 0.0,
+    "actual_visits": 0.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202405,
+    "predicted_share": 0.010062271928520378,
+    "predicted_visits": 0.17105862278484643,
+    "specialty_name": "GENERAL SURGERY",
+    "step": 5,
+    "visits": 17.0
+   },
+   {
+    "actual_share": 0.0,
+    "actual_visits": 0.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202405,
+    "predicted_share": 0.006209089604882426,
+    "predicted_visits": 4.011071884754047,
+    "specialty_name": "INTERNAL MEDICINE",
+    "step": 5,
+    "visits": 646.0
+   },
+   {
+    "actual_share": 0.021003500583430573,
+    "actual_visits": 144.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202405,
+    "predicted_share": 0.03320779033767434,
+    "predicted_visits": 227.6726105550953,
+    "specialty_name": "NURSE PRACTITIONER",
+    "step": 5,
+    "visits": 6856.0
+   },
+   {
+    "actual_share": 0.015443447565818502,
+    "actual_visits": 420.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202405,
+    "predicted_share": 0.02637296162357266,
+    "predicted_visits": 717.2390643146821,
+    "specialty_name": "ORTHOPEDIC SURGERY",
+    "step": 5,
+    "visits": 27196.0
+   },
+   {
+    "actual_share": 0.02299298519095869,
+    "actual_visits": 118.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202405,
+    "predicted_share": 0.029340022923181452,
+    "predicted_visits": 150.57299764176722,
+    "specialty_name": "OSTEOPATHIC MEDICINE",
+    "step": 5,
+    "visits": 5132.0
+   },
+   {
+    "actual_share": 0.0,
+    "actual_visits": 0.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202405,
+    "predicted_share": 0.007717946434494154,
+    "predicted_visits": 0.2701281252072954,
+    "specialty_name": "OTHER",
+    "step": 5,
+    "visits": 35.0
+   },
+   {
+    "actual_share": 0.004796163069544364,
+    "actual_visits": 2.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202405,
+    "predicted_share": 0.022313671602043974,
+    "predicted_visits": 9.304801058052337,
+    "specialty_name": "PAIN MEDICINE",
+    "step": 5,
+    "visits": 417.0
+   },
+   {
+    "actual_share": 0.07371483996120272,
+    "actual_visits": 76.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202405,
+    "predicted_share": 0.07598200958971521,
+    "predicted_visits": 78.33745188699638,
+    "specialty_name": "PHYSICAL MEDICINE & REHAB",
+    "step": 5,
+    "visits": 1031.0
+   },
+   {
+    "actual_share": 0.017985906260242542,
+    "actual_visits": 439.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202405,
+    "predicted_share": 0.024954141922304027,
+    "predicted_visits": 609.0806960395967,
+    "specialty_name": "PHYSICIAN ASSISTANT",
+    "step": 5,
+    "visits": 24408.0
+   },
+   {
+    "actual_share": 0.012453300124533,
+    "actual_visits": 10.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202405,
+    "predicted_share": 0.01169853871946404,
+    "predicted_visits": 9.393926591729624,
+    "specialty_name": "RHEUMATOLOGY",
+    "step": 5,
+    "visits": 803.0
+   },
+   {
+    "actual_share": 0.03446295232624928,
+    "actual_visits": 60.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202405,
+    "predicted_share": 0.049553007907591325,
+    "predicted_visits": 86.2717867671165,
+    "specialty_name": "SPORTS MEDICINE",
+    "step": 5,
+    "visits": 1741.0
+   },
+   {
+    "actual_share": 0.016853932584269662,
+    "actual_visits": 6.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202406,
+    "predicted_share": 0.0223079018851651,
+    "predicted_visits": 7.941613071118775,
+    "specialty_name": "ANESTHESIOLOGY",
+    "step": 6,
+    "visits": 356.0
+   },
+   {
+    "actual_share": 0.017174515235457065,
+    "actual_visits": 31.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202406,
+    "predicted_share": 0.013547225906861983,
+    "predicted_visits": 24.45274276188588,
+    "specialty_name": "FAMILY PRACTICE",
+    "step": 6,
+    "visits": 1805.0
+   },
+   {
+    "actual_share": 0.045454545454545456,
+    "actual_visits": 1.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202406,
+    "predicted_share": 0.010744290025314277,
+    "predicted_visits": 0.2363743805569141,
+    "specialty_name": "GENERAL SURGERY",
+    "step": 6,
+    "visits": 22.0
+   },
+   {
+    "actual_share": 0.0,
+    "actual_visits": 0.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202406,
+    "predicted_share": 0.005441158686380782,
+    "predicted_visits": 3.4333711311062736,
+    "specialty_name": "INTERNAL MEDICINE",
+    "step": 6,
+    "visits": 631.0
+   },
+   {
+    "actual_share": 0.020163831127914304,
+    "actual_visits": 128.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202406,
+    "predicted_share": 0.03585678544989426,
+    "predicted_visits": 227.6188740359288,
+    "specialty_name": "NURSE PRACTITIONER",
+    "step": 6,
+    "visits": 6348.0
+   },
+   {
+    "actual_share": 0.016455234466826084,
+    "actual_visits": 406.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202406,
+    "predicted_share": 0.026878951569425245,
+    "predicted_visits": 663.184372072429,
+    "specialty_name": "ORTHOPEDIC SURGERY",
+    "step": 6,
+    "visits": 24673.0
+   },
+   {
+    "actual_share": 0.01847778266608007,
+    "actual_visits": 84.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202406,
+    "predicted_share": 0.028926606990145216,
+    "predicted_visits": 131.50035537720015,
+    "specialty_name": "OSTEOPATHIC MEDICINE",
+    "step": 6,
+    "visits": 4546.0
+   },
+   {
+    "actual_share": 0.0,
+    "actual_visits": 0.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202406,
+    "predicted_share": 0.008396041832376423,
+    "predicted_visits": 0.20150500397703416,
+    "specialty_name": "OTHER",
+    "step": 6,
+    "visits": 24.0
+   },
+   {
+    "actual_share": 0.030226700251889168,
+    "actual_visits": 12.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202406,
+    "predicted_share": 0.023370615208570113,
+    "predicted_visits": 9.278134237802336,
+    "specialty_name": "PAIN MEDICINE",
+    "step": 6,
+    "visits": 397.0
+   },
+   {
+    "actual_share": 0.08705114254624592,
+    "actual_visits": 80.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202406,
+    "predicted_share": 0.06725240502325999,
+    "predicted_visits": 61.80496021637593,
+    "specialty_name": "PHYSICAL MEDICINE & REHAB",
+    "step": 6,
+    "visits": 919.0
+   },
+   {
+    "actual_share": 0.01821818339927823,
+    "actual_visits": 419.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202406,
+    "predicted_share": 0.025271188688719876,
+    "predicted_visits": 581.2120686518684,
+    "specialty_name": "PHYSICIAN ASSISTANT",
+    "step": 6,
+    "visits": 22999.0
+   },
+   {
+    "actual_share": 0.01226158038147139,
+    "actual_visits": 9.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202406,
+    "predicted_share": 0.011852844202951707,
+    "predicted_visits": 8.699987644966553,
+    "specialty_name": "RHEUMATOLOGY",
+    "step": 6,
+    "visits": 734.0
+   },
+   {
+    "actual_share": 0.035024154589371984,
+    "actual_visits": 58.0,
+    "cutoff": 202312,
+    "model": "gbm",
+    "month_id": 202406,
+    "predicted_share": 0.04783357489872399,
+    "predicted_visits": 79.21240003228692,
+    "specialty_name": "SPORTS MEDICINE",
+    "step": 6,
+    "visits": 1656.0
+   }
+  ],
+  "serving_t1": {
+   "1": "last_month",
+   "3": "last_month",
+   "6": "last_month"
+  },
+  "serving_t2": {
+   "1": "logistic",
+   "3": "logistic",
+   "6": "gbm"
+  }
+ },
+ "meta": {
+  "g4_columns": [
+   "g4_logit_spec_share_lag1",
+   "g4_spec_change_3m",
+   "g4_missing"
+  ],
+  "horizons": [
+   1,
+   3,
+   6
+  ],
+  "n_boot": 2000,
+  "plan": "docs/modelling_plan.md (DL-78)",
+  "seed": 0
+ }
+}
