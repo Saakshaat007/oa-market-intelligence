@@ -102,16 +102,20 @@ def test_every_page_runs_without_an_error_and_has_no_free_text_box(page, title):
 def test_every_page_but_the_overview_starts_with_a_note_on_how_old_the_data_are(page):
     # the age is the one in the last publish run's record (it changes with every publish), so the
     # test reads it from the committed run log instead of remembering a number
-    age = data.last_run()["monitoring"]["freshness"]["age_days"]
-    assert age == 56  # fresh: the newest month (Sep 2026) is under 100 days old
+    freshness = data.last_run()["monitoring"]["freshness"]
+    stale = freshness["status"] == "stale"
+    # the newest month (Sep 2026) is fresh under 100 days old and stale after it
+    assert stale == (freshness["age_days"] > freshness["max_age_days"])
+    colour = "orange" if stale else "green"
     for title in overview.TAB_NAMES[1:]:
         chips = [m.value for m in page(title).markdown if "-badge[Data to " in m.value]
         assert len(chips) == 1, title
-        assert chips[0].startswith(":green-badge[Data to Sep 2026")
+        assert chips[0].startswith(f":{colour}-badge[Data to Sep 2026")
     overview_page = page("Overview")
     assert not [m for m in overview_page.markdown if "-badge[Data to " in m.value]
-    # no stale-data warning while the data are fresh (stale wording: test_serving_views)
-    assert not [w for w in overview_page.warning if "No newer extract has arrived" in w.value]
+    # the stale-data warning shows exactly when the data are stale (wording: test_serving_views)
+    warned = [w for w in overview_page.warning if "No newer extract has arrived" in w.value]
+    assert bool(warned) == stale
 
 
 # ------------------------------------------------------------------ the shared filter bar
