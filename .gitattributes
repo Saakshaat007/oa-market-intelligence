@@ -1,2 +1,3 @@
-# Notebooks are analysis write-ups: count them as documentation so the language bar shows the code.
-*.ipynb linguist-documentation
+# Notebooks are analysis write-ups with large saved chart outputs: leave them out of the
+# language statistics so the bar reflects the Python codebase.
+*.ipynb linguist-documentation -linguist-detectable
