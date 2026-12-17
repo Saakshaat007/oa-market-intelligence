@@ -203,7 +203,7 @@ its specialty and market context (17%). Model cards: [segment share](docs/model_
 |---|---|
 | Data and warehouse | Python, pandas, openpyxl, Pandera, SQLAlchemy, SQLite (star schema, Bronze/Silver/Gold) |
 | Modelling | scikit-learn, statsmodels, SHAP, MLflow |
-| Serving | FastAPI, Mangum, NumPy, Streamlit, Plotly, pyvis, Claude API |
+| Serving | FastAPI, Mangum, NumPy, Streamlit, Altair (Vega-Lite), pyvis, Claude API |
 | Packaging | Docker (pipeline, website, API and an AWS Lambda image), Docker Compose |
 | Cloud | AWS Lambda, S3, ECR, CloudWatch, SNS, CloudFormation |
 | Automation | GitHub Actions (CI, monthly run, OIDC deploys, daily canary), Dagster |
