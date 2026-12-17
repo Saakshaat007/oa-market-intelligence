@@ -4,9 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "oa-market-intelligence-system"
-version = "0.1.0"
+version = "1.0.0"
 description = "OA and RA market intelligence: Zilretta visit share from IQVIA NMTA data, a warehouse, features, models and results"
 readme = "README.md"
+license = {file = "LICENSE"}
+authors = [{name = "Saakshaat Saini"}]
 requires-python = ">=3.12"
 # The tested, fully pinned set is requirements.txt (CI and the Docker image install it); these are
 # the direct runtime dependencies with the lower bounds the code relies on.

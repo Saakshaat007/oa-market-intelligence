@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use or refer to this work, please cite it as below."
+title: "OA Market Intelligence: forecasting a drug's share of doctor visits, with stated trust"
+type: software
+authors:
+  - family-names: Saini
+    given-names: Saakshaat
+version: 1.0.0
+date-released: 2026-12-17
+license: MIT
+repository-code: "https://github.com/Saakshaat007/oa-market-intelligence"
+url: "https://oa-market-intelligence-system-gc4jn4n6qqdf8mnaliabff.streamlit.app"
+abstract: >-
+  An end-to-end machine learning system that forecasts Zilretta's share of
+  knee-osteoarthritis doctor visits from IQVIA NMTA data and states how far each
+  forecast can be trusted: a tested nine-stage pipeline into a SQLite star schema,
+  pre-registered walk-forward model tests against simple baselines, a FastAPI
+  service on AWS Lambda, a Streamlit website and a Claude question box.
+keywords:
+  - machine learning
+  - mlops
+  - forecasting
+  - healthcare analytics
+  - data engineering

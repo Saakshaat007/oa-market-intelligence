@@ -15,7 +15,8 @@ and a Claude-powered question box.
 ![AWS Lambda](https://img.shields.io/badge/AWS%20Lambda-FF9900?logo=awslambda&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
-![Tests](https://img.shields.io/badge/tests-1%2C600%2B%20passing-2ea44f)
+![Tests](https://img.shields.io/badge/tests-1%2C700%2B%20passing-2ea44f)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 [**Live website**](https://oa-market-intelligence-system-gc4jn4n6qqdf8mnaliabff.streamlit.app) ·
 [Architecture](docs/architecture.md) ·
@@ -183,7 +184,7 @@ its specialty and market context (17%). Model cards: [segment share](docs/model_
 
 ## Engineering highlights
 
-- **About 1,600 automated tests**, plus an end-to-end job that runs the real data through every pipeline stage
+- **About 1,800 automated tests**, plus an end-to-end job that runs the real data through every pipeline stage
   twice and requires byte-identical output.
 - **Reproducible:** the same data, code and seed give identical results, and every run records the versions of
   its data, code and environment.
@@ -246,7 +247,7 @@ infra/aws/                    CloudFormation templates (4 stacks)
 .github/workflows/            CI, monthly pipeline, deploy and daily canary
 notebooks/                    executed analysis notebooks (EDA to modelling)
 docs/                         architecture, findings, model cards, decision log and more
-tests/                        about 1,600 tests
+tests/                        about 1,800 tests
 loadtest/                     the Locust load test
 ```
 
@@ -265,7 +266,8 @@ loadtest/                     the Locust load test
 
 - **Main dataset:** an IQVIA NMTA patient-visit extract (72 months, Oct 2020 to Sep 2026, 167 products,
   53 specialties) in [`data/raw/`](data/raw/). It's licensed data, used with permission and included here so the
-  work reproduces. Please don't reuse it outside this project.
+  work reproduces. Please don't reuse it outside this project: the MIT [licence](LICENSE) covers the code and
+  docs only, not this data or anything derived from it.
   - The visit counts are aggregated, with no patient-level records.
   - The two `Branded Generic` reference workbooks were rebuilt from the CSV files supplied with the extract, so
     their Grand Total row is a stand-in.

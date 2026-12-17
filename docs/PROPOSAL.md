@@ -533,7 +533,7 @@ A model card (`docs/MODEL_CARD.md`) will be published alongside the trained clas
 
 ## 16. Preliminary Results (To Be Completed)
 
-This section was written at the proposal stage so results could be filled in directly. **Update (October 2026): the direction classifier has been trained and tested.** The full Phase 4 results are in [`phase4_results.md`](phase4_results.md); the headline for the Up / Down / Flat classifier (35 walk-forward test months) is below.
+This section was written at the proposal stage so results could be filled in directly. **Update (October 2026): the direction classifier has been trained and tested.** The full Phase 4 results are in `phase4_results.md` (archived, not in this repository); the headline for the Up / Down / Flat classifier (35 walk-forward test months) is below.
 
 | Metric | Persistence Baseline | Trained Classifier | Statistically Significant? |
 |---|---|---|---|
