@@ -16,7 +16,6 @@ and a Claude-powered question box.
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-1%2C700%2B%20passing-2ea44f)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 [**Live website**](https://oa-market-intelligence-system-gc4jn4n6qqdf8mnaliabff.streamlit.app) ·
 [Architecture](docs/architecture.md) ·
@@ -266,8 +265,7 @@ loadtest/                     the Locust load test
 
 - **Main dataset:** an IQVIA NMTA patient-visit extract (72 months, Oct 2020 to Sep 2026, 167 products,
   53 specialties) in [`data/raw/`](data/raw/). It's licensed data, used with permission and included here so the
-  work reproduces. Please don't reuse it outside this project: the MIT [licence](LICENSE) covers the code and
-  docs only, not this data or anything derived from it.
+  work reproduces. Please don't reuse this data, or anything derived from it, outside this project.
   - The visit counts are aggregated, with no patient-level records.
   - The two `Branded Generic` reference workbooks were rebuilt from the CSV files supplied with the extract, so
     their Grand Total row is a stand-in.
